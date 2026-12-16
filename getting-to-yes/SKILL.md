@@ -16,7 +16,7 @@ tools:
 
 ## Overview
 
-Getting to Yes (예스를 이끌어내는 협상법) presents principled negotiation (원칙적 협상), developed at the Harvard Negotiation Project. It rejects the choice between "soft" (relationship-focused, yielding) and "hard" (position-focused, aggressive) negotiation, offering a third way: be SOFT on people and HARD on the problem.
+Getting to Yes (a negotiation method for reaching agreement) presents principled negotiation, developed at the Harvard Negotiation Project. It rejects the choice between "soft" (relationship-focused, yielding) and "hard" (position-focused, aggressive) negotiation, offering a third way: be SOFT on people and HARD on the problem.
 
 ## Sub-commands
 
@@ -31,7 +31,7 @@ Getting to Yes (예스를 이끌어내는 협상법) presents principled negotia
 
 ## The Three Negotiation Styles
 
-| Dimension | Soft (유약한) | Hard (강경한) | Principled (원칙적) |
+| Dimension | Soft  | Hard  | Principled  |
 |---|---|---|---|
 | Participants are... | Friends | Adversaries | Problem-solvers |
 | Goal | Agreement | Victory | Wise outcome efficiently |
@@ -46,13 +46,13 @@ Getting to Yes (예스를 이끌어내는 협상법) presents principled negotia
 
 ## The 4 Principles
 
-### Principle 1: Separate the People from the Problem (사람과 문제를 분리하라)
+### Principle 1: Separate the People from the Problem
 
-Every negotiation has two dimensions: the substance (내용) and the relationship (관계). Most negotiators entangle them.
+Every negotiation has two dimensions: the substance and the relationship. Most negotiators entangle them.
 
 **Three people problems:**
 
-**1. Perception (인식)**
+**1. Perception **
 - Each side sees what it wants to see
 - Don't deduce their intentions from your fears
 - Don't blame them for your problem
@@ -60,13 +60,13 @@ Every negotiation has two dimensions: the substance (내용) and the relationshi
 - Give them a stake in the outcome by involving them in the process
 - Make proposals consistent with their values (face-saving)
 
-**2. Emotion (감정)**
+**2. Emotion **
 - Recognize and understand emotions — yours and theirs
 - Make emotions explicit: "I'm feeling frustrated. Are you?"
 - Allow the other side to let off steam — don't react to emotional outbursts
 - Use symbolic gestures (apology, acknowledgment, shared meal)
 
-**3. Communication (소통)**
+**3. Communication **
 - Listen actively and acknowledge what is being said
 - Speak to be understood, not to impress
 - Speak about yourself, not about them ("I feel let down" not "You broke your word")
@@ -75,10 +75,10 @@ Every negotiation has two dimensions: the substance (내용) and the relationshi
 **Key technique — Build a working relationship:**
 Before the negotiation starts, establish rapport. Once emotions rise, it's too late to build trust.
 
-### Principle 2: Focus on Interests, Not Positions (입장이 아닌 이해관계에 집중하라)
+### Principle 2: Focus on Interests, Not Positions
 
-**Position (입장):** What someone SAYS they want — "I want $500K"
-**Interest (이해관계):** WHY they want it — security, fairness, recognition, autonomy
+**Position:** What someone SAYS they want — "I want $500K"
+**Interest:** WHY they want it — security, fairness, recognition, autonomy
 
 **The classic example:**
 Two sisters fight over an orange (positions). One wants the peel for baking, the other wants the juice. If they'd discussed interests, both could have 100%.
@@ -88,11 +88,11 @@ Two sisters fight over an orange (positions). One wants the peel for baking, the
 2. Ask "WHY NOT?" — "What would be wrong with this alternative?"
 3. Realize each side has MULTIPLE interests
 4. The most powerful interests are basic human needs:
-   - Security (안전)
-   - Economic well-being (경제적 안녕)
-   - Sense of belonging (소속감)
-   - Recognition (인정)
-   - Control over one's life (자율성)
+   - Security
+   - Economic well-being
+   - Sense of belonging
+   - Recognition
+   - Control over one's life
 
 **How to discuss interests:**
 - Make your interests vivid and specific — not "fairness" but "if I accept this, I'll lose $X per month"
@@ -100,7 +100,7 @@ Two sisters fight over an orange (positions). One wants the peel for baking, the
 - Be hard on the problem, soft on the people
 - Look forward, not backward — "What should we do?" not "Who's to blame?"
 
-### Principle 3: Invent Options for Mutual Gain (상호 이익을 위한 선택지를 만들어라)
+### Principle 3: Invent Options for Mutual Gain
 
 Most negotiations fail because people see the pie as fixed. Expand the pie first.
 
@@ -112,13 +112,13 @@ Most negotiations fail because people see the pie as fixed. Expand the pie first
 
 **Techniques to generate options:**
 
-**Brainstorming session rules (브레인스토밍 규칙):**
+**Brainstorming session rules:**
 1. Separate inventing from deciding — no criticism during generation
 2. Broaden the options — don't look for a single answer
 3. Search for mutual gains — identify shared interests
 4. Make their decision easy — what would they say yes to?
 
-**The Circle Chart (원형 차트):**
+**The Circle Chart:**
 ```
 Step 1: PROBLEM — What's wrong? (symptoms)
 Step 2: ANALYSIS — What are the causes? (diagnosis)
@@ -126,33 +126,33 @@ Step 3: APPROACHES — What strategies could address the causes? (theoretical so
 Step 4: ACTION IDEAS — What specific steps could be taken? (practical proposals)
 ```
 
-**Dovetailing interests (이해관계 맞물리기):**
+**Dovetailing interests:**
 - Different interests can be complementary, not conflicting
 - They value A more, you value B more → trade A for B
 - Different risk tolerance → one takes more risk for more reward
 - Different time preferences → short-term vs long-term tradeoff
 
-### Principle 4: Insist on Objective Criteria (객관적 기준을 고집하라)
+### Principle 4: Insist on Objective Criteria
 
 When interests conflict, use objective standards rather than a contest of will.
 
 **Types of objective criteria:**
-- Market value (시장 가치)
-- Precedent (선례)
-- Scientific judgment (과학적 판단)
-- Professional standards (전문가 기준)
-- Costs (원가)
-- Moral standards (도덕적 기준)
-- Tradition (관행)
-- Reciprocity (상호성)
-- Court ruling (법원 판결)
-- Equal treatment (동등 대우)
+- Market value
+- Precedent
+- Scientific judgment
+- Professional standards
+- Costs
+- Moral standards
+- Tradition
+- Reciprocity
+- Court ruling
+- Equal treatment
 
 **Types of fair procedures:**
-- Taking turns (순번제)
-- Drawing lots (제비뽑기)
-- Letting someone else decide (제3자 결정)
-- "One cuts, the other chooses" (한 사람이 자르고, 다른 사람이 선택)
+- Taking turns
+- Drawing lots
+- Letting someone else decide
+- "One cuts, the other chooses"
 
 **How to use objective criteria:**
 1. Frame each issue as a joint search for objective criteria
@@ -162,7 +162,7 @@ When interests conflict, use objective standards rather than a contest of will.
 
 ---
 
-## BATNA — Best Alternative to a Negotiated Agreement (합의 불발 시 최선의 대안)
+## BATNA — Best Alternative to a Negotiated Agreement
 
 The single most important concept in negotiation. Your BATNA is your power.
 
@@ -178,7 +178,7 @@ The single most important concept in negotiation. Your BATNA is your power.
 4. **Evaluate** the other side's BATNA — it tells you their power
 5. **Never reveal** your BATNA unless it's very strong
 
-**ZOPA — Zone of Possible Agreement (합의 가능 영역):**
+**ZOPA — Zone of Possible Agreement:**
 ```
 Your BATNA ──────[====ZOPA====]────── Their BATNA
           Your          Their
@@ -192,7 +192,7 @@ If your reservation point (walk-away price) is WORSE than theirs, there's a ZOPA
 
 ## Advanced Techniques
 
-### The One-Text Procedure (단일 텍스트 절차)
+### The One-Text Procedure
 
 When multiple parties can't agree, a mediator (or one side) creates a single draft:
 1. Ask all sides about their interests (not positions)
@@ -204,7 +204,7 @@ When multiple parties can't agree, a mediator (or one side) creates a single dra
 
 Used in the Camp David Accords (1978). 23 drafts. It worked.
 
-### Negotiation Jujitsu (협상 유도술)
+### Negotiation Jujitsu
 
 When the other side uses hard bargaining tactics:
 1. **Don't push back** — redirect their energy
@@ -213,7 +213,7 @@ When the other side uses hard bargaining tactics:
 4. **Ask questions** instead of making statements
 5. **Use silence** — people are uncomfortable with it and will fill it
 
-### Dealing with Dirty Tricks (더러운 수법 대처)
+### Dealing with Dirty Tricks
 
 | Trick | Response |
 |---|---|

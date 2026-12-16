@@ -467,7 +467,7 @@ The emotional temperature of the situation changes which frameworks are availabl
 **Goal:** De-escalate to HIGH before using any other framework.
 
 **If someone is in danger of self-harm or harming others, communication frameworks are NOT the answer. Connect to professional help immediately:**
-- Korea: 1393 (자살예방상담전화) / 1366 (여성긴급전화) / 112 (경찰)
+- Korea: 1393 (Suicide Prevention Hotline) / 1366 (Women's Emergency Hotline) / 112 (Police)
 - US: 988 (Suicide & Crisis Lifeline) / 911 (Emergency)
 - Japan: 0570-064-556 (いのちの電話)
 - International: befrienders.org/find-support

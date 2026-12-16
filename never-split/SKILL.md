@@ -16,7 +16,7 @@ tools:
 
 ## Overview
 
-Chris Voss, former FBI lead international kidnapping negotiator, distills decades of high-stakes negotiation into practical tactics. The core insight: negotiation is not about logic — it's about emotions (감정). The person who best understands and influences emotions wins. These tools work in business deals, salary negotiations, buying a car, and everyday conversations.
+Chris Voss, former FBI lead international kidnapping negotiator, distills decades of high-stakes negotiation into practical tactics. The core insight: negotiation is not about logic — it's about emotions. The person who best understands and influences emotions wins. These tools work in business deals, salary negotiations, buying a car, and everyday conversations.
 
 ## Sub-commands
 
@@ -31,7 +31,7 @@ Chris Voss, former FBI lead international kidnapping negotiator, distills decade
 
 ## Core Principles
 
-### 1. Tactical Empathy (전술적 공감)
+### 1. Tactical Empathy
 
 Understanding the feelings and mindset of the counterpart AND demonstrating that understanding. Not agreeing — understanding.
 
@@ -55,7 +55,7 @@ Understanding the feelings and mindset of the counterpart AND demonstrating that
 
 ## The 9 Core Tactics
 
-### Tactic 1: Mirroring (미러링 — 따라하기)
+### Tactic 1: Mirroring (repeating their words)
 
 Repeat the last 1-3 critical words (or key phrase) the other person said, with an upward inflection.
 
@@ -75,15 +75,15 @@ Repeat the last 1-3 critical words (or key phrase) the other person said, with a
 3. Repeat 1-3 words, not full sentences
 4. Works especially well when you don't understand something
 
-### Tactic 2: Labeling (라벨링 — 감정에 이름 붙이기)
+### Tactic 2: Labeling
 
 Name the emotion you detect in the other person.
 
 **Formulas:**
-- "It seems like..." (~ 인 것 같네요)
-- "It sounds like..." (~ 처럼 들리네요)
-- "It looks like..." (~ 처럼 보이네요)
-- "It feels like..." (~ 느낌이 드네요)
+- "It seems like..."
+- "It sounds like..."
+- "It looks like..."
+- "It feels like..."
 
 **NEVER say "I" — it makes it about you:**
 - BAD: "**I** think you're frustrated"
@@ -98,7 +98,7 @@ Name the emotion you detect in the other person.
 - "It sounds like there's been a lot of pressure from above on this."
 - "It looks like fairness is really important to you here."
 
-### Tactic 3: The Accusation Audit (비난 감사 / 선제적 부정 인정)
+### Tactic 3: The Accusation Audit
 
 List every terrible thing the counterpart could think about you — BEFORE they say it.
 
@@ -115,7 +115,7 @@ List every terrible thing the counterpart could think about you — BEFORE they 
 
 Then state your request. The sting has already been pulled.
 
-### Tactic 4: "No" is the Start, Not the End ("아니오"는 시작이다)
+### Tactic 4: "No" is the Start, Not the End
 
 Stop trying to get to "Yes." Aim for "No" first.
 
@@ -125,21 +125,21 @@ Stop trying to get to "Yes." Aim for "No" first.
 - After saying "No," people are more open to listen
 
 **Three types of "Yes":**
-1. **Counterfeit (거짓):** Said to get rid of you — "Yeah, sure, fine"
-2. **Confirmation (확인):** Simple factual agreement — "Yes, that's correct"
-3. **Commitment (진짜):** Real agreement to act — "Yes, let's do it"
+1. **Counterfeit:** Said to get rid of you — "Yeah, sure, fine"
+2. **Confirmation:** Simple factual agreement — "Yes, that's correct"
+3. **Commitment:** Real agreement to act — "Yes, let's do it"
 
 **How to use "No":**
 - Mislabel an emotion on purpose: "It seems like you want this project to fail?" → "No! I just..."
 - Ask a no-oriented question: "Is it a bad idea to...?" / "Have you given up on this?"
 - Email magic: "Have you given up on this project?" (gets responses from ghosts)
 
-### Tactic 5: "That's Right" (바로 그거예요!)
+### Tactic 5: "That's Right"
 
 The two most powerful words in a negotiation. NOT "You're right" — "THAT'S right."
 
-**"You're right" (당신 말이 맞아요):** A polite dismissal. They use it to make you shut up.
-**"That's right" (바로 그거예요):** A genuine breakthrough. They feel deeply understood.
+**"You're right":** A polite dismissal. They use it to make you shut up.
+**"That's right":** A genuine breakthrough. They feel deeply understood.
 
 **How to get to "That's right":**
 1. Listen actively
@@ -150,12 +150,12 @@ The two most powerful words in a negotiation. NOT "You're right" — "THAT'S rig
 > "So you've been working weekends for three months [paraphrase] and it feels like nobody even notices [label]."
 > → "THAT'S right."
 
-### Tactic 6: Calibrated Questions (보정 질문)
+### Tactic 6: Calibrated Questions
 
 Open-ended questions that start with "How" or "What" — they give the other side the illusion of control.
 
 **Power questions:**
-- "How am I supposed to do that?" (가장 강력한 질문)
+- "How am I supposed to do that?" (the most powerful calibrated question)
 - "What about this is important to you?"
 - "How can we solve this problem?"
 - "What are we trying to accomplish here?"
@@ -169,7 +169,7 @@ Open-ended questions that start with "How" or "What" — they give the other sid
 
 **"How am I supposed to do that?"** — The single most important question. It says no without saying no. It makes YOUR problem THEIR problem.
 
-### Tactic 7: The Rule of Three (3의 법칙)
+### Tactic 7: The Rule of Three
 
 Get the other person to agree to the same thing THREE times in the same conversation. Liars and fakers struggle to maintain consistency across three agreements.
 
@@ -180,7 +180,7 @@ Get the other person to agree to the same thing THREE times in the same conversa
 
 If their tone/body language shifts across the three, something is off.
 
-### Tactic 8: The 7-38-55 Rule (커뮤니케이션 비율)
+### Tactic 8: The 7-38-55 Rule
 
 - **7%** of a message is the words
 - **38%** is the tone of voice
@@ -188,14 +188,14 @@ If their tone/body language shifts across the three, something is off.
 
 **Implication:** Pay MORE attention to how they say things than what they say. Incongruence between words and tone = deception or discomfort.
 
-### Tactic 9: Black Swans (블랙스완)
+### Tactic 9: Black Swans
 
 Unknown unknowns — pieces of information that, if discovered, would change everything.
 
 **Three types of leverage:**
-1. **Positive leverage (긍정적 레버리지):** You have something they want
-2. **Negative leverage (부정적 레버리지):** You can cause them pain
-3. **Normative leverage (규범적 레버리지):** Using their own standards/beliefs against them
+1. **Positive leverage:** You have something they want
+2. **Negative leverage:** You can cause them pain
+3. **Normative leverage:** Using their own standards/beliefs against them
 
 **How to find Black Swans:**
 - Face-to-face time (not email)
@@ -206,7 +206,7 @@ Unknown unknowns — pieces of information that, if discovered, would change eve
 
 ---
 
-## Ackerman Bargaining Model (에커먼 흥정 모델)
+## Ackerman Bargaining Model
 
 A systematic approach to price/salary negotiation:
 

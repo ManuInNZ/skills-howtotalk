@@ -48,7 +48,7 @@ Black Swans to discover:
 
 ## Tactic Quick Reference
 
-### Mirroring (미러링)
+### Mirroring
 
 | Do | Don't |
 |---|---|
@@ -64,16 +64,16 @@ Black Swans to discover:
 
 ---
 
-### Labeling (라벨링)
+### Labeling
 
 **Formula:** "It {seems/sounds/looks/feels} like..." + emotion/situation
 
-**Positive emotions (reinforce 강화):**
+**Positive emotions (reinforce):**
 - "It seems like you really care about quality."
 - "It sounds like your team has worked incredibly hard on this."
 - "It looks like fairness is a core value for you."
 
-**Negative emotions (diminish 완화):**
+**Negative emotions (diminish):**
 - "It seems like you're frustrated with the timeline."
 - "It sounds like there's a lot of pressure coming from above."
 - "It looks like you're worried this won't work."
@@ -88,7 +88,7 @@ Common responses to labels:
 
 ---
 
-### Calibrated Questions (보정 질문)
+### Calibrated Questions
 
 **The Big 5:**
 
@@ -124,7 +124,7 @@ Common responses to labels:
 
 ---
 
-### Accusation Audit (비난 감사)
+### Accusation Audit
 
 **Template for common scenarios:**
 
@@ -141,7 +141,7 @@ Common responses to labels:
 
 ---
 
-### Getting to "That's Right" (바로 그거예요)
+### Getting to "That's Right"
 
 **The formula:** Paraphrase + Label = "That's Right"
 
@@ -160,10 +160,10 @@ Common responses to labels:
 
 ---
 
-### Ackerman Model (에커먼 모델) — Step by Step
+### Ackerman Model — Step by Step
 
 **Setup:**
-1. Determine your target price (목표 가격)
+1. Determine your target price
 2. Calculate: 65%, 85%, 95%, 100% of target
 3. Prepare a non-monetary item for the final round
 
@@ -179,7 +179,7 @@ Common responses to labels:
 | — | — | *Label: "It seems like we're very close."* |
 | 4 | 100% | "[Precise number, e.g., 49,850]. That's my absolute number. I can also [non-monetary item]." |
 
-**Non-monetary sweeteners (비금전 양보):**
+**Non-monetary sweeteners:**
 - Extended warranty
 - Free delivery/installation
 - Training sessions
@@ -191,19 +191,19 @@ Common responses to labels:
 
 ## Dealing with Difficult Counterparts
 
-### The Assertive Type (주장형)
+### The Assertive Type
 - They want to be heard. Let them talk first.
 - Mirror and label heavily.
 - Use calibrated questions to redirect.
 - They respect directness — don't be meek.
 
-### The Analyst Type (분석형)
+### The Analyst Type
 - They want data and time to think.
 - Give them detailed information.
 - Don't rush them.
 - Use precise numbers and logic alongside empathy.
 
-### The Accommodator Type (순응형)
+### The Accommodator Type
 - They want the relationship.
 - Build rapport before business.
 - Watch for counterfeit "yes" — they hate saying no.
@@ -220,7 +220,7 @@ Common responses to labels:
 "Have you given up on [the project/this partnership/finding a solution]?"
 → This no-oriented question almost always gets a response.
 
-**The Late Night FM DJ Voice (심야 라디오 DJ 목소리):**
+**The Late Night FM DJ Voice:**
 Even in writing, use a calm, measured, warm tone. No exclamation marks. No ALL CAPS. No urgency. Slow is smooth, smooth is fast.
 
 ---
@@ -229,7 +229,7 @@ Even in writing, use a calm, measured, warm tone. No exclamation marks. No ALL C
 
 | Voice | When | How |
 |---|---|---|
-| **Late Night DJ** (기본 음성) | Default — use 80% of the time | Calm, slow, downward inflection. Soothing. |
+| **Late Night DJ** | Default — use 80% of the time | Calm, slow, downward inflection. Soothing. |
 | **Assertive / Direct** | Rarely — only to set a clear boundary | Declarative. Short. Matter-of-fact. |
 | **Playful / Positive** | Building rapport, softening tough asks | Light, encouraging. Smile while you talk. |
 

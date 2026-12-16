@@ -103,13 +103,13 @@ When someone stops talking, they are often processing. The next thing they say �
 
 **The 3-second rule:** After someone finishes speaking, wait 3 full seconds before responding. This feels eternal. It is transformative.
 
-### Three Types of Silence (침묵의 3가지 종류)
+### Three Types of Silence
 
 | Type | Signs | Your Response |
 |------|-------|--------------|
-| **Thinking Silence** (생각하는 침묵) | Eyes moving, slight head tilt | Wait. They're processing. Don't interrupt. |
-| **Emotional Silence** (감정적 침묵) | Tears, looking down, shallow breathing | Be present. Gentle "take your time." No words needed. |
-| **Resistant Silence** (저항의 침묵) | Arms crossed, looking away, jaw tight | Change approach. "I sense this isn't the right time. What would help?" |
+| **Thinking Silence**  | Eyes moving, slight head tilt | Wait. They're processing. Don't interrupt. |
+| **Emotional Silence**  | Tears, looking down, shallow breathing | Be present. Gentle "take your time." No words needed. |
+| **Resistant Silence**  | Arms crossed, looking away, jaw tight | Change approach. "I sense this isn't the right time. What would help?" |
 
 Misreading silence type is a common mistake — treating thinking silence as resistance (rushing them) or emotional silence as thinking silence (asking analytical questions).
 

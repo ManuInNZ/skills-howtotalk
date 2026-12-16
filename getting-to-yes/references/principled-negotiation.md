@@ -75,15 +75,15 @@ Estimated range: ___ to ___
 
 | Category | My Interests | Their Interests | Shared? |
 |---|---|---|---|
-| Economic (경제적) | ___ | ___ | |
-| Security (안전) | ___ | ___ | |
-| Recognition (인정) | ___ | ___ | |
-| Autonomy (자율) | ___ | ___ | |
-| Belonging (소속감) | ___ | ___ | |
-| Fairness (공정성) | ___ | ___ | |
-| Time/Efficiency (시간) | ___ | ___ | |
-| Reputation (평판) | ___ | ___ | |
-| Relationship (관계) | ___ | ___ | |
+| Economic  | ___ | ___ | |
+| Security  | ___ | ___ | |
+| Recognition  | ___ | ___ | |
+| Autonomy  | ___ | ___ | |
+| Belonging  | ___ | ___ | |
+| Fairness  | ___ | ___ | |
+| Time/Efficiency  | ___ | ___ | |
+| Reputation  | ___ | ___ | |
+| Relationship  | ___ | ___ | |
 
 ### Finding Compatible Interests
 
@@ -217,7 +217,7 @@ wrong?      │  wrong?     │  might be     │   steps?        │
 
 ## Common Situations and Responses
 
-### "Take it or leave it" (최후통첩)
+### "Take it or leave it"
 - Don't accept or reject immediately
 - Ask: "Is this really your final offer, or is there room to discuss?"
 - Explore WHY they've drawn this line

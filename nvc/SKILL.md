@@ -16,7 +16,7 @@ tools:
 
 ## Overview
 
-NVC (비폭력 대화) is a communication framework developed by Marshall Rosenberg that replaces habitual reactive patterns with conscious, empathic responses. It transforms how we express ourselves and hear others by focusing on four components: observations, feelings, needs, and requests.
+NVC is a communication framework developed by Marshall Rosenberg that replaces habitual reactive patterns with conscious, empathic responses. It transforms how we express ourselves and hear others by focusing on four components: observations, feelings, needs, and requests.
 
 ## Sub-commands
 
@@ -31,13 +31,13 @@ NVC (비폭력 대화) is a communication framework developed by Marshall Rosenb
 
 ## Process
 
-### Step 1: Observation (관찰) — Without Evaluation
+### Step 1: Observation — Without Evaluation
 
 State what you **concretely see or hear** without mixing in judgment, interpretation, or evaluation.
 
 **The core distinction:**
-- Observation (관찰): "You arrived at 9:20 for our 9:00 meeting" 
-- Evaluation (평가): "You're always late" / "You don't respect my time"
+- Observation: "You arrived at 9:20 for our 9:00 meeting"
+- Evaluation: "You're always late" / "You don't respect my time"
 
 **Rules:**
 1. Be specific about time and context ("When I saw X..." / "When you said Y...")
@@ -47,14 +47,14 @@ State what you **concretely see or hear** without mixing in judgment, interpreta
 
 **Test:** Would a video camera record this? If not, it's evaluation, not observation.
 
-### Step 2: Feeling (느낌) — Not Thinking
+### Step 2: Feeling — Not Thinking
 
 Identify the **emotion** stimulated by what you observed. Distinguish genuine feelings from thoughts disguised as feelings.
 
-**Real feelings (진짜 느낌):**
-- Sad (슬픔), scared (두려움), angry (분노), hurt (상처), confused (혼란), tired (피곤), hopeful (희망), grateful (감사)
+**Real feelings:**
+- Sad, scared, angry, hurt, confused, tired, hopeful, grateful
 
-**Pseudo-feelings / Faux feelings (가짜 느낌) — actually judgments:**
+**Pseudo-feelings / Faux feelings — actually judgments:**
 - "I feel *abandoned*" (implies someone abandoned you)
 - "I feel *manipulated*" (implies someone is manipulating you)
 - "I feel *unappreciated*" (implies others should appreciate you)
@@ -62,26 +62,26 @@ Identify the **emotion** stimulated by what you observed. Distinguish genuine fe
 
 **Test:** Can you say "I feel ___" and it's purely an internal state? If it requires another person to act on you, it's a judgment.
 
-### Step 3: Need (욕구) — Universal Human Needs
+### Step 3: Need — Universal Human Needs
 
 Connect the feeling to the **underlying need** — the universal human value that is or isn't being met.
 
 **Key principle:** Feelings are caused by needs, not by other people's actions. Others are the *stimulus*, not the *cause*.
 
 **Categories of needs:**
-- Autonomy (자율성): choice, freedom, independence
-- Connection (연결): belonging, intimacy, love, respect, trust
-- Physical (신체적): food, rest, safety, shelter
-- Meaning (의미): contribution, purpose, growth, learning
-- Play (놀이): fun, humor, recreation
-- Integrity (진실성): authenticity, honesty, self-worth
-- Peace (평화): harmony, order, beauty
+- Autonomy: choice, freedom, independence
+- Connection: belonging, intimacy, love, respect, trust
+- Physical: food, rest, safety, shelter
+- Meaning: contribution, purpose, growth, learning
+- Play: fun, humor, recreation
+- Integrity: authenticity, honesty, self-worth
+- Peace: harmony, order, beauty
 
-### Step 4: Request (부탁) — Clear, Positive, Doable
+### Step 4: Request — Clear, Positive, Doable
 
 Make a **specific, positive, present-tense** request — not a demand.
 
-**Request vs Demand (부탁 vs 강요):**
+**Request vs Demand (vs):**
 - Request: The other person can say no without punishment
 - Demand: Saying no leads to blame, guilt, or consequences
 
@@ -95,9 +95,9 @@ Make a **specific, positive, present-tense** request — not a demand.
 
 ---
 
-## Jackal vs Giraffe Language (자칼 vs 기린 언어)
+## Jackal vs Giraffe Language (vs)
 
-| Jackal (자칼) — Life-alienating | Giraffe (기린) — Life-enriching |
+| Jackal  — Life-alienating | Giraffe  — Life-enriching |
 |---|---|
 | Moralistic judgments ("You're wrong") | Observations + feelings + needs |
 | Comparisons ("You're not as good as...") | Empathic connection |
@@ -109,7 +109,7 @@ Make a **specific, positive, present-tense** request — not a demand.
 
 ## Three Modes of NVC
 
-### 1. Self-Empathy (자기 공감)
+### 1. Self-Empathy
 Turn inward. When triggered:
 1. Pause. Notice the physical sensation.
 2. Ask: "What am I observing?" (just facts)
@@ -117,7 +117,7 @@ Turn inward. When triggered:
 4. Ask: "What need of mine is alive right now?"
 5. Ask: "What request could I make — of myself or another?"
 
-### 2. Empathy for Others (타인에 대한 공감)
+### 2. Empathy for Others
 Listen to understand, not to fix or reply:
 1. Put your agenda aside entirely
 2. Guess their feelings: "Are you feeling ___?"
@@ -125,7 +125,7 @@ Listen to understand, not to fix or reply:
 4. Stay with them until they exhale / relax / say "yes, exactly"
 5. Do NOT: advise, console, one-up, educate, or correct
 
-### 3. Honest Expression (솔직한 표현)
+### 3. Honest Expression
 Speak your truth without blame:
 - "When I [observation], I feel [feeling] because I need [need]. Would you be willing to [request]?"
 
@@ -153,16 +153,16 @@ When processing a situation through NVC:
 
 **Situation:** [brief description]
 
-### 1. Observation (관찰)
+### 1. Observation
 [Concrete, specific, camera-testable facts]
 
-### 2. Feeling (느낌)
+### 2. Feeling
 [Genuine emotions — not thoughts or judgments]
 
-### 3. Need (욕구)
+### 3. Need
 [Universal human need connected to the feeling]
 
-### 4. Request (부탁)
+### 4. Request
 [Specific, positive, doable, present-tense request]
 
 ### Full NVC Statement

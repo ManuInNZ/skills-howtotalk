@@ -1,8 +1,8 @@
-# Radical Candor Feedback Guide (래디컬 캔더 피드백 가이드)
+# Radical Candor Feedback Guide
 
 ## SBI Framework — Detailed Reference
 
-### Situation (상황)
+### Situation
 
 Set the context. Be specific about time, place, and circumstance.
 
@@ -14,7 +14,7 @@ Rules:
 - Recent events only (within 48 hours)
 - One situation per feedback session
 
-### Behavior (행동)
+### Behavior
 
 Describe what the person **did**, not what you think they **are**.
 
@@ -26,7 +26,7 @@ Rules:
 - Avoid adjectives about character (lazy, careless, rude)
 - Be specific enough that a camera could have captured it
 
-### Impact (영향)
+### Impact
 
 Explain the effect — on you, the team, the project, or the business.
 
@@ -40,7 +40,7 @@ Three levels of impact:
 
 ---
 
-## Praise Examples (칭찬 예시)
+## Praise Examples
 
 ### Ruinous Empathy (bad)
 > "Great presentation today!"
@@ -50,7 +50,7 @@ Three levels of impact:
 
 ---
 
-## Criticism Examples (비판 예시)
+## Criticism Examples
 
 ### Obnoxious Aggression (bad)
 > "Your code is garbage. Did you even test it?"
