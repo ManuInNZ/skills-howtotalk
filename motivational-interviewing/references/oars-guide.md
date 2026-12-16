@@ -1,4 +1,4 @@
-# OARS Quick Reference Guide (OARS 빠른 참조 가이드)
+# OARS Quick Reference Guide
 
 ## Overview
 
@@ -8,19 +8,19 @@ The four micro-skills of Motivational Interviewing. Use them in combination, wit
 
 ---
 
-## Open Questions (개방형 질문)
+## Open Questions
 
 ### Purpose
 Invite elaboration, exploration, and self-reflection. Cannot be answered yes/no.
 
 ### Starter Phrases
-| Korean | English |
-|--------|---------|
-| ~에 대해 어떻게 생각하세요? | "What do you think about...?" |
-| 어떤 점이 걱정되시나요? | "What concerns you about...?" |
-| ~하면 어떤 점이 달라질까요? | "What would be different if...?" |
-| 가장 중요한 것은 무엇인가요? | "What matters most to you?" |
-| 어떤 것을 시도해 보셨나요? | "What have you tried so far?" |
+| Starter phrase |
+|----------------|
+| "What do you think about...?" |
+| "What concerns you about...?" |
+| "What would be different if...?" |
+| "What matters most to you?" |
+| "What have you tried so far?" |
 
 ### By MI Stage
 
@@ -46,7 +46,7 @@ Invite elaboration, exploration, and self-reflection. Cannot be answered yes/no.
 
 ---
 
-## Affirmations (긍정/인정)
+## Affirmations
 
 ### Purpose
 Recognize the person's strengths, values, and efforts. Build confidence and self-efficacy.
@@ -73,33 +73,33 @@ Affirmations focus on **the person**, not your opinion of them.
 
 ---
 
-## Reflections (반영)
+## Reflections
 
 ### Purpose
 The single most important MI skill. Shows you're listening AND moves the conversation deeper.
 
 ### Types and Examples
 
-#### Simple Reflection (단순 반영)
+#### Simple Reflection
 Repeat or slightly rephrase what they said.
 
 > Client: "I've been drinking more since I lost my job."
 > Reflection: "Your drinking has increased since you became unemployed."
 
-#### Complex Reflection (복합 반영)
+#### Complex Reflection
 Add unstated meaning, emotion, or implication.
 
 > Client: "I've been drinking more since I lost my job."
 > Reflection: "Losing your job left a gap, and drinking has been filling some of that space."
 
-#### Amplified Reflection (증폭 반영)
+#### Amplified Reflection
 Slightly overstate to invite the person to correct you toward change.
 
 > Client: "I don't think my drinking is that bad."
 > Reflection: "So your drinking hasn't caused any problems at all."
 > Client: "Well, I wouldn't say NO problems..."
 
-#### Double-Sided Reflection (양면 반영)
+#### Double-Sided Reflection
 Reflect both sides of the ambivalence. Put Sustain Talk first, Change Talk last.
 
 > Client: "I know I should cut back, but it's how I relax."
@@ -107,7 +107,7 @@ Reflect both sides of the ambivalence. Put Sustain Talk first, Change Talk last.
 
 (Use "and" not "but" — "but" erases what came before it)
 
-#### Feeling Reflection (감정 반영)
+#### Feeling Reflection
 Name the emotion beneath the words.
 
 > Client: "My boss keeps giving me more work and I can't say no."
@@ -123,24 +123,24 @@ Name the emotion beneath the words.
 
 ---
 
-## Summaries (요약)
+## Summaries
 
 ### Purpose
 Collect and organize what the person has shared. Shows deep listening. Creates transition points.
 
 ### Types
 
-#### Collecting Summary (수집 요약)
+#### Collecting Summary
 Gather several things they've said.
 
 > "Let me see if I have this right. You've mentioned that your health has been declining, that your partner has been worried, and that you don't feel as sharp at work as you used to. Did I miss anything?"
 
-#### Linking Summary (연결 요약)
+#### Linking Summary
 Connect something from earlier to something just said.
 
 > "Earlier you mentioned that being a good parent is your top priority. And just now you said your kids have noticed changes in your behavior. How do those connect for you?"
 
-#### Transitional Summary (전환 요약)
+#### Transitional Summary
 Signal a shift — from one topic to another, or from exploring to planning.
 
 > "So to pull this together: you came in feeling uncertain, and as we've talked, you've identified several reasons why change matters to you — your health, your family, and your self-respect. You've also acknowledged some real challenges. Where would you like to go from here?"

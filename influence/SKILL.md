@@ -16,7 +16,7 @@ tools:
 
 ## Overview
 
-Robert Cialdini's research identifies seven universal principles (7가지 설득 원칙) that drive human compliance. These mental shortcuts evolved for good reasons — they help us navigate a complex world efficiently. But they can also be exploited. This skill teaches ethical application AND defense against manipulation.
+Robert Cialdini's research identifies seven universal principles that drive human compliance. These mental shortcuts evolved for good reasons — they help us navigate a complex world efficiently. But they can also be exploited. This skill teaches ethical application AND defence against manipulation.
 
 ## Sub-commands
 
@@ -30,7 +30,7 @@ Robert Cialdini's research identifies seven universal principles (7가지 설득
 
 ## The 7 Principles of Influence
 
-### Principle 1: Reciprocity (상호성)
+### Principle 1: Reciprocity
 
 **How it works:** When someone gives us something, we feel compelled to give something back. This is deeply wired — societies that developed reciprocity survived; those that didn't, collapsed.
 
@@ -46,7 +46,7 @@ Robert Cialdini's research identifies seven universal principles (7가지 설득
 - In business: free samples, valuable content, helpful introductions
 - In relationships: be generous without keeping score (but not as a manipulation)
 
-**Rejection-then-retreat (거절 후 양보) technique:**
+**Rejection-then-retreat technique:**
 1. Make a large request (likely to be rejected)
 2. Follow with a smaller request (your actual goal)
 3. The smaller request looks like a concession → triggers reciprocity
@@ -59,12 +59,12 @@ Robert Cialdini's research identifies seven universal principles (7가지 설득
 
 ---
 
-### Principle 2: Commitment & Consistency (일관성)
+### Principle 2: Commitment & Consistency
 
 **How it works:** Once we take a stand or make a choice, we encounter personal and interpersonal pressure to behave consistently with that commitment. We want to appear (and be) consistent with what we've already done.
 
 **Mechanism:**
-- Small commitments lead to larger ones (foot-in-the-door / 문전 걸치기)
+- Small commitments lead to larger ones (foot-in-the-door)
 - Public commitments are stronger than private ones
 - Written commitments are stronger than verbal ones
 - Active commitments (choosing to do) are stronger than passive ones
@@ -77,7 +77,7 @@ Robert Cialdini's research identifies seven universal principles (7가지 설득
 - In management: Let people set their own targets → they'll work harder to meet them
 - In sales: "You mentioned quality is your top priority..." → link your offer to their stated value
 
-**The lowball technique (미끼 기법):**
+**The lowball technique:**
 1. Get commitment to an attractive deal
 2. Reveal hidden costs or remove the attractive feature
 3. Person still feels committed (consistency pressure)
@@ -91,14 +91,14 @@ Robert Cialdini's research identifies seven universal principles (7가지 설득
 
 ---
 
-### Principle 3: Social Proof (사회적 증거)
+### Principle 3: Social Proof
 
 **How it works:** We determine what is correct by observing what other people think is correct. The greater the uncertainty, the more we look to others.
 
 **Mechanism:**
 - We follow what similar others do (similarity matters)
 - Uncertainty amplifies the effect — "When in doubt, follow the crowd"
-- Largest effect when the proof comes from people like us (동질 집단)
+- Largest effect when the proof comes from people like us
 - Numbers matter — "5 million customers can't be wrong"
 
 **Ethical use:**
@@ -119,11 +119,11 @@ Robert Cialdini's research identifies seven universal principles (7가지 설득
 - Fake reviews, inflated numbers, manufactured consensus
 - Ask: "Is this social proof genuine? From people truly like me?"
 - Beware of "pluralistic ignorance" — everyone follows the group, but nobody actually agrees
-- In emergencies: don't wait for others to act (bystander effect / 방관자 효과)
+- In emergencies: don't wait for others to act (bystander effect)
 
 ---
 
-### Principle 4: Authority (권위)
+### Principle 4: Authority
 
 **How it works:** We defer to experts and authority figures — often automatically, based on symbols of authority rather than actual expertise.
 
@@ -141,7 +141,7 @@ Robert Cialdini's research identifies seven universal principles (7가지 설득
 - In business: display relevant certifications, experience, publications
 - In persuasion: cite experts who support your position
 
-**The vulnerability admission (취약점 인정):**
+**The vulnerability admission:**
 Paradoxically, admitting a weakness INCREASES perceived authority:
 - "I'm not an expert in X, but in my 20 years of Y..."
 - "There are downsides to our approach — specifically..."
@@ -155,7 +155,7 @@ Paradoxically, admitting a weakness INCREASES perceived authority:
 
 ---
 
-### Principle 5: Liking (호감)
+### Principle 5: Liking
 
 **How it works:** We prefer to say yes to people we know and like. Several factors influence liking, and they can be triggered systematically.
 
@@ -163,11 +163,11 @@ Paradoxically, admitting a weakness INCREASES perceived authority:
 
 | Factor | Mechanism | Example |
 |---|---|---|
-| Physical attractiveness (외모) | Halo effect — attractive = good | Good-looking salespeople sell more |
-| Similarity (유사성) | We like people who are like us | Same hometown, same hobbies, same values |
-| Compliments (칭찬) | Even obvious flattery often works | "You clearly have great taste" |
-| Contact & Cooperation (접촉+협력) | Familiarity and working together | Joint projects build bonds |
-| Conditioning & Association (연합) | We like messengers of good news | Sports fans say "WE won" but "THEY lost" |
+| Physical attractiveness  | Halo effect — attractive = good | Good-looking salespeople sell more |
+| Similarity  | We like people who are like us | Same hometown, same hobbies, same values |
+| Compliments  | Even obvious flattery often works | "You clearly have great taste" |
+| Contact & Cooperation (+) | Familiarity and working together | Joint projects build bonds |
+| Conditioning & Association  | We like messengers of good news | Sports fans say "WE won" but "THEY lost" |
 
 **Ethical use:**
 - Find genuine common ground — shared interests, backgrounds, values
@@ -186,16 +186,16 @@ Paradoxically, admitting a weakness INCREASES perceived authority:
 
 ---
 
-### Principle 6: Scarcity (희소성)
+### Principle 6: Scarcity
 
-**How it works:** Opportunities seem more valuable to us when their availability is limited. We fear loss more than we desire gain (loss aversion / 손실 회피).
+**How it works:** Opportunities seem more valuable to us when their availability is limited. We fear loss more than we desire gain (loss aversion).
 
 **Mechanism:**
 - "Limited time offer" / "Only 3 left in stock"
 - Deadline pressure: "Offer expires Friday"
 - Exclusive information: "I'm not supposed to tell you this, but..."
 - Competition: "Another buyer is interested"
-- Psychological reactance: When freedom is threatened, we want it MORE (청소년 반항)
+- Psychological reactance: When freedom is threatened, we want it MORE
 
 **Two conditions that amplify scarcity:**
 1. **Newly scarce** — Something we COULD have but might lose is more motivating than something we never had
@@ -215,9 +215,9 @@ Paradoxically, admitting a weakness INCREASES perceived authority:
 
 ---
 
-### Principle 7: Unity (일체감) — *Added in Pre-Suasion (2016)*
+### Principle 7: Unity — *Added in Pre-Suasion (2016)*
 
-**How it works:** We say yes to people who are "one of us" — not just similar (liking), but belonging to the same identity group. Shared identity ("우리") is the deepest form of influence.
+**How it works:** We say yes to people who are "one of us" — not just similar (liking), but belonging to the same identity group. Shared identity ("we") is the deepest form of influence.
 
 **Mechanism:**
 - Family and kinship: "We're family"
@@ -227,7 +227,7 @@ Paradoxically, admitting a weakness INCREASES perceived authority:
 - Co-creation: Working together on something creates unity
 
 **Types of unity:**
-1. **Being together** — Shared category membership (같은 집단)
+1. **Being together** — Shared category membership
 2. **Acting together** — Synchronized activity, co-creation, shared rituals
 
 **Ethical use:**
@@ -244,7 +244,7 @@ Paradoxically, admitting a weakness INCREASES perceived authority:
 
 ---
 
-## Pre-Suasion (사전 설득)
+## Pre-Suasion
 
 Cialdini's 2016 follow-up introduced the concept that what happens BEFORE the persuasion attempt matters as much as the attempt itself.
 
@@ -252,8 +252,8 @@ Cialdini's 2016 follow-up introduced the concept that what happens BEFORE the pe
 
 **Key pre-suasion tactics:**
 - **Attention = Importance:** What people focus on, they consider important
-- **Priming (점화 효과):** Exposure to a concept makes related concepts more accessible
-- **Anchoring (앵커링):** The first number/idea sets the reference point
+- **Priming:** Exposure to a concept makes related concepts more accessible
+- **Anchoring:** The first number/idea sets the reference point
 - **Environmental cues:** Physical warmth → warmth toward others; heavy clipboard → serious evaluation
 - **Questions as focus tools:** "Do you consider yourself adventurous?" → person now thinks of adventurous self → more likely to try something new
 
@@ -347,7 +347,7 @@ If any is no: reconsider.
 
 ---
 
-## Persuasion vs Manipulation: The Line (설득 vs 조작의 경계)
+## Persuasion vs Manipulation: The Line (vs)
 
 | Situation | Persuasion (OK) | Manipulation (NOT OK) |
 |-----------|----------------|----------------------|

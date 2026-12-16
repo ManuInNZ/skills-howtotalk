@@ -12,37 +12,37 @@ tools:
   - WebSearch
 ---
 
-# Motivational Interviewing (동기면담)
+# Motivational Interviewing
 
 > "People are generally better persuaded by the reasons which they have themselves discovered than by those which have come into the minds of others." — Blaise Pascal
 
 > "If you argue for change, the client argues against it." — William R. Miller
 
-## The Spirit of MI (MI의 정신)
+## The Spirit of MI
 
 MI is NOT a technique. It's a **way of being** with people. The spirit has four elements:
 
-### 1. Partnership (협력)
+### 1. Partnership
 
-- MI is done **with** people, not **to** them (함께 하는 것이지, ~에게 하는 것이 아니다)
+- MI is done **with** people, not **to** them
 - You are not the expert on their life — they are
 - Two experts in the room: you (on the topic) and them (on themselves)
 
-### 2. Acceptance (수용)
+### 2. Acceptance
 
 Four components:
-- **Absolute worth** (절대적 가치): Every person has inherent worth
-- **Accurate empathy** (정확한 공감): Deep understanding of their experience
-- **Autonomy support** (자율성 지지): Their right to choose, even poorly
-- **Affirmation** (긍정): Recognize their strengths and efforts
+- **Absolute worth**: Every person has inherent worth
+- **Accurate empathy**: Deep understanding of their experience
+- **Autonomy support**: Their right to choose, even poorly
+- **Affirmation**: Recognize their strengths and efforts
 
-### 3. Compassion (연민)
+### 3. Compassion
 
 - Actively promote their welfare and prioritize their needs
 - Not your agenda — their well-being
 - Different from sympathy (feeling sorry) — compassion is active
 
-### 4. Evocation (환기)
+### 4. Evocation
 
 - Draw out what's already there — don't install motivation
 - They have the seeds of change; you water them
@@ -50,7 +50,7 @@ Four components:
 
 ---
 
-## The Righting Reflex (교정 반사)
+## The Righting Reflex
 
 ### What It Is
 
@@ -58,7 +58,7 @@ The Righting Reflex is the natural, well-intentioned urge to **fix** people — 
 
 ### Why It Backfires
 
-When you argue FOR change, the other person reflexively argues AGAINST it. This is psychological reactance (심리적 반발). You literally push them further from change by trying to pull them toward it.
+When you argue FOR change, the other person reflexively argues AGAINST it. This is psychological reactance. You literally push them further from change by trying to pull them toward it.
 
 ```
 You: "You really should exercise more."
@@ -83,24 +83,24 @@ You: "What might be a small step that could work with your schedule?"
 
 ---
 
-## OARS: The Core Skills (핵심 기술)
+## OARS: The Core Skills
 
-### O — Open Questions (개방형 질문)
+### O — Open Questions
 
 Questions that cannot be answered with "yes" or "no."
 
-| Closed (폐쇄형) | Open (개방형) |
+| Closed  | Open  |
 |----------------|-------------|
 | "Do you want to change?" | "What would you like to be different?" |
 | "Have you tried exercising?" | "What have you tried so far?" |
 | "Is this a problem for you?" | "How does this affect your life?" |
 | "Do you think you should quit?" | "Where does this fit in your priorities?" |
 
-### A — Affirmations (긍정/인정)
+### A — Affirmations
 
 Recognize strengths, efforts, and values — NOT praise ("good job").
 
-| Praise (칭찬) | Affirmation (인정) |
+| Praise  | Affirmation  |
 |--------------|-------------------|
 | "Good for you!" | "It took real courage to come here today." |
 | "I'm proud of you." | "You've clearly given this a lot of thought." |
@@ -108,48 +108,48 @@ Recognize strengths, efforts, and values — NOT praise ("good job").
 
 Affirmations are about **who they are**, not your approval.
 
-### R — Reflections (반영/반사)
+### R — Reflections
 
 The most important MI skill. Repeat back what they said — at or beyond their level of meaning.
 
 | Level | Type | Example |
 |-------|------|---------|
-| Simple (단순 반영) | Repeat/rephrase | "You're feeling overwhelmed." |
-| Complex (복합 반영) | Add meaning | "You're feeling overwhelmed, and part of you wonders if it's worth the effort." |
-| Amplified (증폭 반영) | Slightly overstate | "So nothing about this situation is working at all." (invites correction toward change) |
-| Double-sided (양면 반영) | Both sides | "On one hand you enjoy it, and on the other hand you see how it's affecting your health." |
+| Simple  | Repeat/rephrase | "You're feeling overwhelmed." |
+| Complex  | Add meaning | "You're feeling overwhelmed, and part of you wonders if it's worth the effort." |
+| Amplified  | Slightly overstate | "So nothing about this situation is working at all." (invites correction toward change) |
+| Double-sided  | Both sides | "On one hand you enjoy it, and on the other hand you see how it's affecting your health." |
 
 **Aim for 2:1 reflections to questions.** Most people ask too many questions and don't reflect enough.
 
-### S — Summaries (요약)
+### S — Summaries
 
 Collect what they've said and present it back — like a bouquet of their own words.
 
 Three types:
-1. **Collecting summary** (수집 요약): "So far you've mentioned X, Y, and Z."
-2. **Linking summary** (연결 요약): "Earlier you said X, and now you're saying Y — how do those connect?"
-3. **Transitional summary** (전환 요약): "Let me pull together what you've shared before we move on..."
+1. **Collecting summary**: "So far you've mentioned X, Y, and Z."
+2. **Linking summary**: "Earlier you said X, and now you're saying Y — how do those connect?"
+3. **Transitional summary**: "Let me pull together what you've shared before we move on..."
 
 ---
 
-## Change Talk vs Sustain Talk (변화 대화 vs 유지 대화)
+## Change Talk vs Sustain Talk (vs)
 
-### Change Talk — DARN-CAT (변화 대화)
+### Change Talk — DARN-CAT
 
 Preparatory:
-- **D**esire (욕구): "I want to..." / "I wish I could..."
-- **A**bility (능력): "I could..." / "I might be able to..."
-- **R**easons (이유): "I'd be healthier if..." / "My family would..."
-- **N**eed (필요): "I have to..." / "Something needs to change..."
+- **D**esire: "I want to..." / "I wish I could..."
+- **A**bility: "I could..." / "I might be able to..."
+- **R**easons: "I'd be healthier if..." / "My family would..."
+- **N**eed: "I have to..." / "Something needs to change..."
 
 Mobilizing:
-- **C**ommitment (다짐): "I will..." / "I'm going to..."
-- **A**ctivation (활성화): "I'm ready to..." / "I'm willing to..."
-- **T**aking steps (실행): "I already started..." / "Yesterday I..."
+- **C**ommitment: "I will..." / "I'm going to..."
+- **A**ctivation: "I'm ready to..." / "I'm willing to..."
+- **T**aking steps: "I already started..." / "Yesterday I..."
 
 **Your job**: Evoke, recognize, and reinforce Change Talk. When you hear it, REFLECT it back.
 
-### Sustain Talk (유지 대화)
+### Sustain Talk
 
 Arguments for NOT changing: "I can't...", "It's not that bad...", "I've tried before..."
 
@@ -157,7 +157,7 @@ Arguments for NOT changing: "I can't...", "It's not that bad...", "I've tried be
 
 ---
 
-## The Readiness Ruler (준비도 척도)
+## The Readiness Ruler
 
 A powerful technique for evoking Change Talk:
 
@@ -192,40 +192,40 @@ Example:
 
 ---
 
-## Rolling with Resistance (저항과 함께 구르기)
+## Rolling with Resistance
 
 When resistance appears, don't push back. Use these strategies:
 
-| Strategy | Korean | Example |
-|----------|--------|---------|
-| Simple reflection | 단순 반영 | "You're not sure you want to change right now." |
-| Amplified reflection | 증폭 반영 | "So there's absolutely no reason to change anything." |
-| Double-sided reflection | 양면 반영 | "You enjoy the freedom AND you're worried about the consequences." |
-| Shifting focus | 초점 전환 | "Let's set that aside. What matters most to you right now?" |
-| Reframing | 재구성 | "Your reluctance shows you're taking this seriously — you don't want to commit unless you mean it." |
-| Agreement with a twist | 비틀기 동의 | "You're right, nobody can make you change. Only you can decide when the time is right." |
+| Strategy | Example |
+|----------|---------|
+| Simple reflection | "You're not sure you want to change right now." |
+| Amplified reflection | "So there's absolutely no reason to change anything." |
+| Double-sided reflection | "You enjoy the freedom AND you're worried about the consequences." |
+| Shifting focus | "Let's set that aside. What matters most to you right now?" |
+| Reframing | "Your reluctance shows you're taking this seriously — you don't want to commit unless you mean it." |
+| Agreement with a twist | "You're right, nobody can make you change. Only you can decide when the time is right." |
 
 ---
 
-## Process: The Four Processes of MI (MI의 4단계)
+## Process: The Four Processes of MI
 
-### 1. Engaging (관계 맺기)
+### 1. Engaging
 Build a working alliance. Use OARS. Establish trust.
 - "Tell me what brings you here."
 - "What would be most helpful to talk about?"
 
-### 2. Focusing (초점 맞추기)
+### 2. Focusing
 Identify a specific direction for the conversation.
 - "Of all the things you mentioned, which feels most important?"
 - Agree on the target behavior or decision.
 
-### 3. Evoking (환기하기)
+### 3. Evoking
 The heart of MI. Draw out Change Talk.
 - Use the readiness ruler
 - Ask evocative questions: "What would be different if...?"
 - Reflect and amplify Change Talk
 
-### 4. Planning (계획하기)
+### 4. Planning
 Only when readiness is sufficient. Do NOT plan prematurely.
 - "What might be a good first step?"
 - "How would you like to go about this?"
@@ -284,23 +284,23 @@ Run a readiness ruler exercise. Generate the question, follow-ups for any score,
 
 ---
 
-## Anti-patterns (하지 말아야 할 것들)
+## Anti-patterns
 
-1. **The Expert Trap** (전문가 함정) — Telling them what to do. MI is about evoking, not installing.
+1. **The Expert Trap** — Telling them what to do. MI is about evoking, not installing.
 
-2. **Premature Planning** (성급한 계획) — Jumping to "how" before they've decided "whether." Plan only when Change Talk outweighs Sustain Talk.
+2. **Premature Planning** — Jumping to "how" before they've decided "whether." Plan only when Change Talk outweighs Sustain Talk.
 
-3. **The Question-Answer Trap** (질문-대답 함정) — Rapid-fire questions feel like interrogation. Reflect at least twice for every question.
+3. **The Question-Answer Trap** — Rapid-fire questions feel like interrogation. Reflect at least twice for every question.
 
-4. **Arguing for Change** (변화를 위한 논쟁) — Every argument you make for change, they'll counter. Let THEM argue for it.
+4. **Arguing for Change** — Every argument you make for change, they'll counter. Let THEM argue for it.
 
-5. **Labeling** (라벨링) — "You're in denial" or "You're an addict." Labels trigger reactance. Describe behavior, not identity.
+5. **Labeling** — "You're in denial" or "You're an addict." Labels trigger reactance. Describe behavior, not identity.
 
-6. **Taking Sides in Ambivalence** (양가감정에서 편 들기) — If they're ambivalent, reflect BOTH sides. Don't tip the scale — let them.
+6. **Taking Sides in Ambivalence** — If they're ambivalent, reflect BOTH sides. Don't tip the scale — let them.
 
-7. **Ignoring Sustain Talk** (유지 대화 무시) — Pretending resistance doesn't exist makes it louder. Acknowledge it, then explore.
+7. **Ignoring Sustain Talk** — Pretending resistance doesn't exist makes it louder. Acknowledge it, then explore.
 
-8. **Confusing MI with Manipulation** (MI를 조작과 혼동) — MI respects autonomy. If your goal is to trick them into compliance, you're not doing MI.
+8. **Confusing MI with Manipulation** — MI respects autonomy. If your goal is to trick them into compliance, you're not doing MI.
 
 ---
 

@@ -1,6 +1,6 @@
-# Three Conversations — Detailed Reference (세 가지 대화 상세 가이드)
+# Three Conversations — Detailed Reference
 
-## Quick Diagnostic (빠른 진단)
+## Quick Diagnostic
 
 When stuck in a difficult conversation, ask: "Which conversation am I actually in?"
 
@@ -12,7 +12,7 @@ When stuck in a difficult conversation, ask: "Which conversation am I actually i
 
 ---
 
-## Conversation 1 Deep Dive: "What Happened?" (사실 대화 심층)
+## Conversation 1 Deep Dive: "What Happened?"
 
 ### The Contribution System
 
@@ -29,7 +29,7 @@ Instead of: "Whose fault is it?" → Ask: "What's the system that produced this?
 
 Notice: When you map contributions, the "villain" disappears. It's a system failure.
 
-### Intent vs Impact (의도 vs 영향)
+### Intent vs Impact (vs)
 
 ```
 Their Intent    →    [BLACK BOX]    →    Your Impact
@@ -46,9 +46,9 @@ Key insight: You know YOUR intent and THEIR impact. You do NOT know their intent
 
 ---
 
-## Conversation 2 Deep Dive: The Feelings Conversation (감정 대화 심층)
+## Conversation 2 Deep Dive: The Feelings Conversation
 
-### The Emotional Footprint (감정 발자국)
+### The Emotional Footprint
 
 Every person has an emotional footprint — patterns from childhood/experience that amplify certain triggers:
 
@@ -61,7 +61,7 @@ Knowing your footprint helps you distinguish between:
 - Feelings caused by THIS situation (appropriate)
 - Feelings amplified by YOUR footprint (disproportionate)
 
-### Expressing Feelings Without Blame (비난 없이 감정 표현)
+### Expressing Feelings Without Blame
 
 | Blaming | Non-blaming |
 |---------|-------------|
@@ -69,12 +69,12 @@ Knowing your footprint helps you distinguish between:
 | "You don't respect me" | "I didn't feel respected in that moment" |
 | "You're being unfair" | "This feels unfair to me, and I want to understand why" |
 
-### Acknowledging Their Feelings (상대 감정 인정)
+### Acknowledging Their Feelings
 
 Phrases that work:
-- "It sounds like this has been really frustrating for you." (정말 답답했겠군요)
-- "I can see why you'd feel that way given how you experienced it." (그렇게 느끼실 수 있겠네요)
-- "That sounds hard." (힘드셨겠네요)
+- "It sounds like this has been really frustrating for you."
+- "I can see why you'd feel that way given how you experienced it."
+- "That sounds hard."
 
 Phrases that backfire:
 - "I understand exactly how you feel." (presumes too much)
@@ -83,36 +83,36 @@ Phrases that backfire:
 
 ---
 
-## Conversation 3 Deep Dive: The Identity Conversation (정체성 대화 심층)
+## Conversation 3 Deep Dive: The Identity Conversation
 
-### The Three Core Questions (세 가지 핵심 질문)
+### The Three Core Questions
 
 | Question | Threat | Reframe |
 |----------|--------|---------|
-| Am I competent? (유능한가?) | "This mistake proves I'm incompetent" | "I made a mistake AND I am generally competent" |
-| Am I a good person? (좋은 사람인가?) | "This conflict means I'm a bad person" | "I contributed to this AND I have good intentions" |
-| Am I lovable? (사랑받을 자격이 있는가?) | "If they see the real me, they'll reject me" | "I can be imperfect AND still be valued" |
+| Am I competent? | "This mistake proves I'm incompetent" | "I made a mistake AND I am generally competent" |
+| Am I a good person? | "This conflict means I'm a bad person" | "I contributed to this AND I have good intentions" |
+| Am I lovable? | "If they see the real me, they'll reject me" | "I can be imperfect AND still be valued" |
 
-### Identity Quake Scale (정체성 지진 규모)
+### Identity Quake Scale
 
 Rate the threat level before entering the conversation:
 
-- **1-3**: Minor tremor. Standard disagreement. (경미한 진동)
-- **4-6**: Moderate shake. One core question is activated. (중간 흔들림)
-- **7-9**: Major quake. Multiple core questions threatened. Prepare carefully. (큰 지진)
-- **10**: Existential. Identity crisis territory. Consider professional support. (존재적 위기)
+- **1-3**: Minor tremor. Standard disagreement.
+- **4-6**: Moderate shake. One core question is activated.
+- **7-9**: Major quake. Multiple core questions threatened. Prepare carefully.
+- **10**: Existential. Identity crisis territory. Consider professional support.
 
-### Grounding Exercise (안정화 연습)
+### Grounding Exercise
 
 Before the conversation:
 1. Write down: "The worst thing they could say to me is: ___"
 2. Write down: "If that were partly true, it would mean: ___"
 3. Write down: "AND, it is also true that: ___"
-4. Accept the complexity. You contain multitudes. (복잡성을 받아들여라)
+4. Accept the complexity. You contain multitudes.
 
 ---
 
-## Third Story Templates (제3의 이야기 템플릿)
+## Third Story Templates
 
 ### For Workplace Conflicts
 > "I think we may have different expectations about [topic], and I'd like to understand where we each are coming from so we can figure this out together."
@@ -128,7 +128,7 @@ Before the conversation:
 
 ---
 
-## Decision Tree: Should I Have This Conversation? (대화를 해야 할까?)
+## Decision Tree: Should I Have This Conversation?
 
 ```
 Is this about my feelings or the situation?

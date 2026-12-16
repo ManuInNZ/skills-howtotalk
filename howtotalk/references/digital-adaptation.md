@@ -8,10 +8,10 @@ When communication frameworks were developed, most assumed face-to-face interact
 
 ## Channel Characteristics
 
-### Text (카톡 / 슬랙 / 이메일)
+### Text
 
 - **No tone of voice** — Words carry 100% of the meaning. Sarcasm, warmth, and urgency are invisible without deliberate markers.
-- **Emoji/이모티콘 as tone markers** — A period at the end of "OK." feels cold. "OK!" or "OK 👍" feels warm. Emoji are not decoration; they are tone.
+- **Emoji as tone markers** — A period at the end of "OK." feels cold. "OK!" or "OK 👍" feels warm. Emoji are not decoration; they are tone.
 - **Read receipts as pressure** — Seeing "read" without a reply creates anxiety. Be aware that read receipts add implicit urgency.
 - **Asynchronous = time to think** — This is a superpower. You can draft, revise, and think before sending. Use it.
 - **Permanence** — Text messages are screenshots waiting to happen. Never write what you wouldn't want forwarded.
@@ -24,7 +24,7 @@ When communication frameworks were developed, most assumed face-to-face interact
 - **Screen sharing shifts power** — The person sharing controls attention. Be deliberate about when to share and when to stop.
 - **Breakout rooms** — Digital equivalent of "let's step outside for a moment." Use for difficult 1:1 within group contexts.
 
-### Voice Call (전화)
+### Voice Call
 
 - **Tone of voice available, body language not** — You can hear emotion but can't see it. Listen harder.
 - **Silence is ambiguous** — In person, silence with eye contact = attentive. On phone, silence = "Are you still there?"
@@ -74,8 +74,8 @@ Actually **easier** in text — you can draft each step carefully:
 
 - **Sparkline** translates perfectly to slide decks — alternate between "What Is" and "What Could Be" slides
 - **STAR** works well in written case studies and LinkedIn posts
-- **기승전결** — Natural fit for Korean business emails and reports
-- **두괄식** — The default for Slack/Teams messages: lead with the conclusion, support below
+- **Four-part narrative structure** — A natural fit for Korean business emails and reports
+- **Conclusion-first structure** — The default for Slack/Teams messages: lead with the conclusion, support below
 
 ### Influence in Digital Contexts
 
@@ -91,7 +91,7 @@ Actually **easier** in text — you can draft each step carefully:
 **"When in doubt, move to higher-bandwidth channel."**
 
 ```
-Text (카톡/슬랙) → Voice call → Video call → In-person
+Text  → Voice call → Video call → In-person
      Lowest                                    Highest
      bandwidth                                 bandwidth
 ```
@@ -108,7 +108,7 @@ Not every conversation needs to be "upgraded." Stay in text when:
 - You need a written record
 - The other person needs time to process (introverts, ESL speakers, emotional topics)
 - You want to be precise and avoid being put on the spot
-- 두괄식 delivery: conclusion + supporting points, no discussion needed
+- Conclusion-first delivery: conclusion + supporting points, no discussion needed
 
 ### When to Move to Voice/Video
 
@@ -123,13 +123,13 @@ Move up when:
 
 ## Cross-Cultural Digital Norms
 
-| Norm | Korea (한국) | US/Western | Note |
+| Norm | Korea  | US/Western | Note |
 |------|-------------|------------|------|
-| Response speed | Fast expected (특히 카톡) | Async OK | Korean 카톡 culture expects quick replies |
-| Emoji use | Heavy, expressive | Moderate | Korean 이모티콘 carry nuance |
+| Response speed | Fast expected | Async OK | Korean KakaoTalk culture expects quick replies |
+| Emoji use | Heavy, expressive | Moderate | Korean emoji convey nuance |
 | Video cameras | Often off in large meetings | Expected on in some cultures | Ask, don't assume |
 | After-hours messages | Common, expected to read | Can be seen as boundary violation | Know your audience |
-| Voice messages | Common (카톡 voice) | Less common | Bridging text and call |
+| Voice messages | Common (voice) | Less common | Bridging text and call |
 
 ---
 

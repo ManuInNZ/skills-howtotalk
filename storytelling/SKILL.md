@@ -12,22 +12,22 @@ tools:
   - WebSearch
 ---
 
-# Storytelling Frameworks (스토리텔링 프레임워크)
+# Storytelling Frameworks
 
 > "The universe is made of stories, not atoms." — Muriel Rukeyser
 
 > "Stories are just data with a soul." — Brene Brown
 
-## Why Storytelling Matters (왜 스토리텔링인가)
+## Why Storytelling Matters
 
-- Facts inform; stories **transform** (사실은 알리고, 이야기는 변화시킨다)
+- Facts inform; stories **transform**
 - People retain 65-70% of information shared through stories vs 5-10% of statistics
 - Stories activate the brain's motor cortex, sensory cortex, and frontal cortex — facts activate only Broca's and Wernicke's areas
 - Every great leader, salesperson, and teacher is a storyteller
 
 ---
 
-## Framework 1: The Hero's Journey (영웅의 여정)
+## Framework 1: The Hero's Journey
 
 ### Origin
 Joseph Campbell's *The Hero with a Thousand Faces* (1949), refined by Christopher Vogler for Hollywood in *The Writer's Journey* (1992).
@@ -45,20 +45,20 @@ Joseph Campbell's *The Hero with a Thousand Faces* (1949), refined by Christophe
     6. Tests, Allies, Enemies    12. Return with the Elixir
 ```
 
-| # | Stage | Korean | Business Application |
-|---|-------|--------|---------------------|
-| 1 | Ordinary World | 일상 세계 | Current state of the customer/company |
-| 2 | Call to Adventure | 모험으로의 부름 | The problem or opportunity appears |
-| 3 | Refusal of the Call | 부름의 거부 | Hesitation, risk aversion, status quo bias |
-| 4 | Meeting the Mentor | 멘토와의 만남 | Your product/service/advisor enters |
-| 5 | Crossing the Threshold | 문턱 넘기 | Decision to act, commitment |
-| 6 | Tests, Allies, Enemies | 시련, 동맹, 적 | Implementation challenges, partners |
-| 7 | Approach to Inmost Cave | 가장 깊은 동굴 접근 | Preparing for the biggest challenge |
-| 8 | Ordeal | 시련 (최고의 시험) | The crisis moment, the pivot |
-| 9 | Reward | 보상 (칼 쥐기) | First results, validation |
-| 10 | The Road Back | 귀환의 길 | Scaling, sustaining the change |
-| 11 | Resurrection | 부활 | Final test that proves transformation |
-| 12 | Return with Elixir | 영약과 함께 귀환 | New normal, lessons to share |
+| # | Stage | Business Application |
+|---|-------|---------------------|
+| 1 | Ordinary World | Current state of the customer/company |
+| 2 | Call to Adventure | The problem or opportunity appears |
+| 3 | Refusal of the Call | Hesitation, risk aversion, status quo bias |
+| 4 | Meeting the Mentor | Your product/service/advisor enters |
+| 5 | Crossing the Threshold | Decision to act, commitment |
+| 6 | Tests, Allies, Enemies | Implementation challenges, partners |
+| 7 | Approach to Inmost Cave | Preparing for the biggest challenge |
+| 8 | Ordeal | The crisis moment, the pivot |
+| 9 | Reward | First results, validation |
+| 10 | The Road Back | Scaling, sustaining the change |
+| 11 | Resurrection | Final test that proves transformation |
+| 12 | Return with Elixir | New normal, lessons to share |
 
 ### Business Shortcut: 5-Stage Hero's Journey
 
@@ -71,26 +71,26 @@ For presentations and pitches, condense to 5 stages:
 
 ---
 
-## Framework 2: STAR Method (STAR 기법)
+## Framework 2: STAR Method
 
 ### Origin
 Developed for behavioral interview questions. Now used broadly for structured storytelling.
 
 ### Structure
 
-| Element | Korean | Description | Time |
-|---------|--------|-------------|------|
-| **S**ituation | 상황 | Set the context | 10-15% |
-| **T**ask | 과제 | What was your responsibility/goal | 10-15% |
-| **A**ction | 행동 | What specifically you did (the "I", not "we") | 50-60% |
-| **R**esult | 결과 | Quantifiable outcome + what you learned | 20-25% |
+| Element | Description | Time |
+|---------|-------------|------|
+| **S**ituation | Set the context | 10-15% |
+| **T**ask | What was your responsibility/goal | 10-15% |
+| **A**ction | What specifically you did (the "I", not "we") | 50-60% |
+| **R**esult | Quantifiable outcome + what you learned | 20-25% |
 
 ### STAR+ Enhancement
 
 Add these to make STAR stories memorable:
-- **Stakes**: What would have happened if you failed? (위험)
-- **Tension**: What moment was most uncertain? (긴장)
-- **Insight**: What did you learn that you still use today? (통찰)
+- **Stakes**: What would have happened if you failed?
+- **Tension**: What moment was most uncertain?
+- **Insight**: What did you learn that you still use today?
 
 ### Example Structure
 
@@ -108,31 +108,31 @@ Classic direct-response copywriting framework. Used in sales, marketing, and per
 
 ### Structure
 
-| Element | Korean | Purpose | Emotion |
-|---------|--------|---------|---------|
-| **P**roblem | 문제 | Name their pain | Recognition: "Yes, that's me" |
-| **A**gitate | 자극/심화 | Make the pain vivid and urgent | Anxiety: "This is worse than I thought" |
-| **S**olution | 해결 | Present your answer | Relief: "There's a way out" |
+| Element | Purpose | Emotion |
+|---------|---------|---------|
+| **P**roblem | Name their pain | Recognition: "Yes, that's me" |
+| **A**gitate | Make the pain vivid and urgent | Anxiety: "This is worse than I thought" |
+| **S**olution | Present your answer | Relief: "There's a way out" |
 
 ### Agitation Techniques
 
 The "Agitate" step is what separates mediocre from great persuasion:
 
-1. **Consequences** (결과): "If this continues for 6 more months..."
-2. **Comparison** (비교): "Your competitors have already solved this..."
-3. **Hidden costs** (숨겨진 비용): "The real cost isn't the tool — it's the 4 hours/week your team wastes on..."
-4. **Emotional cost** (감정적 비용): "Every Sunday night, that pit in your stomach..."
-5. **Social proof of pain** (고통의 사회적 증거): "73% of teams report this exact frustration..."
+1. **Consequences**: "If this continues for 6 more months..."
+2. **Comparison**: "Your competitors have already solved this..."
+3. **Hidden costs**: "The real cost isn't the tool — it's the 4 hours/week your team wastes on..."
+4. **Emotional cost**: "Every Sunday night, that pit in your stomach..."
+5. **Social proof of pain**: "73% of teams report this exact frustration..."
 
 ### PAS vs PASO
 
-Extended version adds **Outcome** (결과):
+Extended version adds **Outcome**:
 - **P**roblem → **A**gitate → **S**olution → **O**utcome
 - Outcome = concrete vision of life after the solution
 
 ---
 
-## Framework 4: Pixar Story Spine (픽사 스토리 스파인)
+## Framework 4: Pixar Story Spine
 
 ### Origin
 Created by Kenn Adams for improvisational theater. Adopted by Pixar as a story development tool.
@@ -140,15 +140,15 @@ Created by Kenn Adams for improvisational theater. Adopted by Pixar as a story d
 ### The Spine
 
 ```
-Once upon a time, there was ___.          (옛날에 ___가 있었다)
-Every day, ___.                           (매일 ___했다)
-One day, ___.                             (어느 날 ___가 일어났다)
-Because of that, ___.                     (그 때문에 ___)
-Because of that, ___.                     (그 때문에 ___)
-Because of that, ___.                     (그 때문에 ___)
-Until finally, ___.                       (마침내 ___)
-And ever since then, ___.                 (그 이후로 ___)
-The moral is: ___.                        (교훈은 ___)
+Once upon a time, there was ___.
+Every day, ___.
+One day, ___.
+Because of that, ___.
+Because of that, ___.
+Because of that, ___.
+Until finally, ___.
+And ever since then, ___.
+The moral is: ___.
 ```
 
 ### Business Example
@@ -173,12 +173,12 @@ The moral is: ___.                        (교훈은 ___)
 
 ---
 
-## Framework 5: Nancy Duarte's Sparkline (낸시 두아르떼의 스파크라인)
+## Framework 5: Nancy Duarte's Sparkline
 
 ### Origin
 Nancy Duarte's *Resonate* (2010). Analyzed hundreds of great speeches (MLK, Steve Jobs) and found a common structure.
 
-### The Pattern: What Is vs What Could Be (현재 vs 가능한 미래)
+### The Pattern: What Is vs What Could Be (vs)
 
 ```
   What Could Be ─────╮    ╭────╮    ╭──── NEW BLISS
@@ -192,8 +192,8 @@ Nancy Duarte's *Resonate* (2010). Analyzed hundreds of great speeches (MLK, Stev
 ```
 
 The speaker oscillates between:
-- **What Is** (현재 상태): The current reality, the problem, the pain
-- **What Could Be** (가능한 미래): The vision, the possibility, the promise
+- **What Is**: The current reality, the problem, the pain
+- **What Could Be**: The vision, the possibility, the promise
 
 Each swing creates contrast and tension. The audience is pulled between dissatisfaction and hope.
 
@@ -220,29 +220,29 @@ Each swing creates contrast and tension. The audience is pulled between dissatis
 
 ### Key Principles
 
-- **Contrast creates energy** (대비가 에너지를 만든다) — Without "What Is", "What Could Be" has no weight
+- **Contrast creates energy** — Without "What Is", "What Could Be" has no weight
 - **End on "What Could Be"** — Always leave the audience in the aspirational state
 - **The audience is the hero** — You are the mentor. The sparkline shows THEIR journey, not yours.
 - **STAR moment** — Every great presentation needs one "Something They'll Always Remember" moment
 
 ---
 
-## Framework 6: 기승전결 (起承轉結) — Korean/East Asian Narrative
+## Framework 6: Four-Part Narrative Structure — Korean/East Asian Narrative
 
 The traditional Korean 4-act structure:
 
-| Stage | 한자 | Meaning | Function |
-|-------|------|---------|----------|
-| 기(起) | Rise | Introduction | Set the scene, present the topic |
-| 승(承) | Continue | Development | Build on the introduction, add details |
-| 전(轉) | Turn | Twist/Pivot | Unexpected turn, new perspective, the "but..." |
-| 결(結) | Conclude | Resolution | Wrap up, lesson learned, call to action |
+| Stage | Meaning | Function |
+|-------|---------|----------|
+| Rise | Introduction | Set the scene, present the topic |
+| Continue | Development | Build on the introduction, add details |
+| Turn | Twist/Pivot | Unexpected turn, new perspective, the "but..." |
+| Conclude | Resolution | Wrap up, lesson learned, call to action |
 
 When to use: Korean business presentations, writing for Korean audiences, any situation where the audience expects gradual build-up before the point.
 
 ---
 
-## Framework 7: 두괄식 (頭括式) — Conclusion-First
+## Framework 7: Conclusion-First Structure
 
 Korean business standard: State the conclusion/recommendation FIRST, then support with evidence.
 
@@ -260,7 +260,7 @@ Analyze a communication need and recommend the best framework.
 
 ### /story:korean
 
-Apply 기승전결 or 두괄식 to your content. Analyzes whether your audience/context calls for gradual build-up (기승전결) or conclusion-first (두괄식).
+Apply the four-part narrative structure or conclusion-first structure to your content. Analyse whether your audience/context calls for gradual build-up or a conclusion-first approach.
 
 **Input**: Your topic, audience, and context (Korean business? presentation? report?).
 
@@ -319,27 +319,27 @@ Create a Sparkline presentation structure.
 
 ---
 
-## Anti-patterns (하지 말아야 할 것들)
+## Anti-patterns
 
-1. **Data Dump Disguised as Story** (데이터 덤프를 이야기로 위장) — Adding "Once upon a time" to a spreadsheet doesn't make it a story. Stories need character, conflict, and change.
+1. **Data Dump Disguised as Story** — Adding "Once upon a time" to a spreadsheet doesn't make it a story. Stories need character, conflict, and change.
 
-2. **The Hero Is Always You** (주인공이 항상 나) — In business storytelling, the customer/audience is the hero. You are the mentor/guide.
+2. **The Hero Is Always You** — In business storytelling, the customer/audience is the hero. You are the mentor/guide.
 
-3. **No Stakes** (위험 없음) — Without risk of failure, there's no tension. No tension, no attention.
+3. **No Stakes** — Without risk of failure, there's no tension. No tension, no attention.
 
-4. **Burying the Lead** (핵심을 묻어버리기) — Don't save the payoff for minute 30 of a 30-minute talk. Hook them in 30 seconds.
+4. **Burying the Lead** — Don't save the payoff for minute 30 of a 30-minute talk. Hook them in 30 seconds.
 
-5. **Generic Stories** (일반적인 이야기) — "A company had a problem and solved it" convinces no one. Specific details create belief.
+5. **Generic Stories** — "A company had a problem and solved it" convinces no one. Specific details create belief.
 
-6. **Forcing a Framework** (프레임워크 강제 적용) — Not every situation needs the full Hero's Journey. A 2-minute update needs STAR, not 12 stages.
+6. **Forcing a Framework** — Not every situation needs the full Hero's Journey. A 2-minute update needs STAR, not 12 stages.
 
-7. **Neglecting Emotion** (감정 무시) — Logic makes people think; emotion makes people act. Every story needs an emotional beat.
+7. **Neglecting Emotion** — Logic makes people think; emotion makes people act. Every story needs an emotional beat.
 
-8. **Happy Endings Without Struggle** (고생 없는 해피엔딩) — Transformation without difficulty is unbelievable. Show the mess.
+8. **Happy Endings Without Struggle** — Transformation without difficulty is unbelievable. Show the mess.
 
 ---
 
-## Framework Selection Guide (프레임워크 선택 가이드)
+## Framework Selection Guide
 
 | Situation | Best Framework | Why |
 |-----------|---------------|-----|

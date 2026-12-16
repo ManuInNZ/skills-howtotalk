@@ -1,63 +1,63 @@
-# Storytelling Frameworks — Detailed Reference (스토리텔링 프레임워크 상세)
+# Storytelling Frameworks — Detailed Reference
 
 ## Hero's Journey: Full 12 Stages with Examples
 
-### Act I: Departure (출발)
+### Act I: Departure
 
-**1. Ordinary World (일상 세계)**
+**1. Ordinary World **
 The hero's normal life before the adventure. Establish empathy.
 - *Star Wars*: Luke on the moisture farm
 - *Business*: "Before we adopted cloud, deployments took 3 weeks..."
 
-**2. Call to Adventure (모험으로의 부름)**
+**2. Call to Adventure **
 Something disrupts the ordinary. A problem, opportunity, or message.
 - *Star Wars*: R2-D2's holographic message
 - *Business*: "Then our biggest competitor launched in half our time..."
 
-**3. Refusal of the Call (부름의 거부)**
+**3. Refusal of the Call **
 Hesitation. Fear. The comfort of the known.
 - *Star Wars*: "I can't get involved. I have work to do."
 - *Business*: "Our board said the risk was too high..."
 
-**4. Meeting the Mentor (멘토와의 만남)**
+**4. Meeting the Mentor **
 A guide appears with wisdom, tools, or confidence.
 - *Star Wars*: Obi-Wan Kenobi
 - *Business*: "Our new CTO had seen this transformation at three other companies..."
 
-**5. Crossing the Threshold (문턱 넘기)**
+**5. Crossing the Threshold **
 The hero commits. No going back.
 - *Star Wars*: Leaving Tatooine
 - *Business*: "We signed the contract and burned the old servers..."
 
-### Act II: Initiation (시련)
+### Act II: Initiation
 
-**6. Tests, Allies, Enemies (시련, 동맹, 적)**
+**6. Tests, Allies, Enemies **
 The new world has rules to learn. Friends and foes emerge.
 - *Business*: "The migration broke 47 integrations. But our DevOps team rallied..."
 
-**7. Approach to the Inmost Cave (가장 깊은 동굴 접근)**
+**7. Approach to the Inmost Cave **
 Preparation for the supreme ordeal.
 - *Business*: "The board review was in 48 hours and we were still 30% behind..."
 
-**8. The Ordeal (시련/최고의 시험)**
+**8. The Ordeal **
 The crisis. Death and rebirth. The darkest moment.
 - *Business*: "The system went down for 8 hours on Black Friday..."
 
-**9. Reward (보상)**
+**9. Reward **
 The hero seizes the prize after surviving the ordeal.
 - *Business*: "When it came back up, order processing was 10x faster..."
 
-### Act III: Return (귀환)
+### Act III: Return
 
-**10. The Road Back (귀환의 길)**
+**10. The Road Back **
 The journey home. New challenges in the old world.
 - *Business*: "Now we had to train 200 people on the new system..."
 
-**11. Resurrection (부활)**
+**11. Resurrection **
 Final test. The hero is transformed.
 - *Business*: "When the next crisis hit, we recovered in minutes, not days..."
 
-**12. Return with the Elixir (영약과 함께 귀환)**
+**12. Return with the Elixir **
 The hero brings back something that benefits the ordinary world.
 - *Business*: "Today, we deploy 50 times a day, and our methodology is now the company standard..."
 
@@ -84,19 +84,19 @@ After drafting your STAR story, ask: "So what?" If you can't answer clearly, sha
 
 ## PAS: Agitation Depth Levels
 
-### Level 1: Surface Pain (표면적 고통)
+### Level 1: Surface Pain
 > "Manual data entry is tedious."
 
-### Level 2: Consequences (결과)
+### Level 2: Consequences
 > "Manual data entry causes 12% error rates, which means 1 in 8 invoices has mistakes."
 
-### Level 3: Ripple Effects (파급 효과)
+### Level 3: Ripple Effects
 > "Those errors take 3 hours each to fix, your best people are wasting time on corrections instead of strategic work, and customers are losing trust."
 
-### Level 4: Identity Threat (정체성 위협)
+### Level 4: Identity Threat
 > "Your team joined to do meaningful analytical work. Instead, they're checking spreadsheets. Your best people are updating their resumes."
 
-### Level 5: Future Catastrophe (미래 재앙)
+### Level 5: Future Catastrophe
 > "In 18 months, your competitor — who automated this last year — will be two product generations ahead of you."
 
 **Rule**: Agitate to Level 3-4 for most business contexts. Level 5 only when the threat is genuinely existential.
@@ -105,14 +105,14 @@ After drafting your STAR story, ask: "So what?" If you can't answer clearly, sha
 
 ## Pixar Story Spine: Variations
 
-### The Reverse Spine (역순 스파인)
+### The Reverse Spine
 Start from the ending and work backwards. Useful for case studies.
 
 > "Today, Company X processes 10M transactions/day with 99.99% uptime."
 > "But it wasn't always this way."
 > "Once upon a time, their system crashed every Black Friday..."
 
-### The Compressed Spine (압축 스파인)
+### The Compressed Spine
 For elevator pitches (30-60 seconds):
 
 > "Every day, [audience] struggles with [problem]. One day, [your solution] appeared. Because of that, [benefit]. And ever since, [new reality]."
@@ -145,7 +145,7 @@ Place it at the 60-70% mark of your talk for maximum impact.
 
 ---
 
-## Combining Frameworks (프레임워크 결합)
+## Combining Frameworks
 
 ### PAS + STAR = Case Study
 1. **Problem**: The client's pain

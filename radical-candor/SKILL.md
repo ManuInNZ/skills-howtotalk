@@ -12,38 +12,36 @@ tools:
   - WebSearch
 ---
 
-# Radical Candor (래디컬 캔더)
+# Radical Candor
 
 > "It's not mean. It's clear." — Kim Scott
 
-## Core Model: The 2x2 Matrix (2x2 매트릭스)
+## Core Model: The 2x2 Matrix
 
 ```
-                    Challenge Directly (직접적으로 도전)
-                         HIGH
-                          |
-         Obnoxious    |        Radical
-         Aggression   |        Candor
-         (불쾌한 공격)  |   (래디컬 캔더 - 솔직한 배려)
-                          |
-  LOW ----+---------------+---------------+---- HIGH
-          |               |               |
-  Care    |  Manipulative |   Ruinous     |  Care
-  Person- |  Insincerity  |   Empathy     |  Person-
-  ally    | (조작적 불성실) | (파멸적 공감)   |  ally
-          |               |               |
-                         LOW
-                    Challenge Directly
+                         Challenge Directly
+                              HIGH
+                                |
+         Obnoxious Aggression | Radical Candor
+                                |
+LOW --------+------------------+------------------+-------- HIGH
+            |                  |                  |
+            | Manipulative     | Ruinous Empathy  |
+Care        | Insincerity      |                  | Care
+Personally  |                  |                  | Personally
+            |                  |                  |
+                              LOW
+                         Challenge Directly
 ```
 
-### The Four Quadrants (4분면)
+### The Four Quadrants
 
 | Quadrant | Care | Challenge | Result |
 |----------|------|-----------|--------|
-| **Radical Candor** (래디컬 캔더) | HIGH | HIGH | Growth + Trust |
-| **Ruinous Empathy** (파멸적 공감) | HIGH | LOW | Stagnation — "nice but unhelpful" |
-| **Obnoxious Aggression** (불쾌한 공격) | LOW | HIGH | Fear — "brutal honesty without care" |
-| **Manipulative Insincerity** (조작적 불성실) | LOW | LOW | Backstabbing, politics, passive-aggression |
+| **Radical Candor** | HIGH | HIGH | Growth + Trust |
+| **Ruinous Empathy** | HIGH | LOW | Stagnation — "nice but unhelpful" |
+| **Obnoxious Aggression** | LOW | HIGH | Fear — "brutal honesty without care" |
+| **Manipulative Insincerity** | LOW | LOW | Backstabbing, politics, passive-aggression |
 
 ### Prerequisite: Psychological Safety (Amy Edmondson)
 
@@ -71,43 +69,43 @@ Reference: Edmondson, A. (2019). *The Fearless Organization*. Wiley.
 
 ---
 
-### The "Um" Story (김스콧의 결정적 순간)
+### The "Um" Story (Kim Scott’s defining moment)
 
 After a successful presentation at Google, Sheryl Sandberg pulled Kim aside. She praised what went well, then said: "You said 'um' a lot. Were you aware of it?" Kim brushed it off. Sheryl escalated: "I can see I'm going to have to be more direct. When you say 'um' every third word, it makes you sound stupid." That directness — delivered with genuine care — changed Kim's career. Sheryl wasn't being mean; she cared enough to be clear.
 
 ---
 
-## Process: Giving Feedback (피드백 제공 프로세스)
+## Process: Giving Feedback
 
-### Step 1: Check Your Quadrant (분면 확인)
+### Step 1: Check Your Quadrant
 
 Before speaking, ask yourself:
-- Am I showing I **care personally** about this person? (개인적으로 관심을 보이는가?)
-- Am I **challenging directly** — saying what I actually think? (직접적으로 도전하는가?)
+- Am I showing I **care personally** about this person?
+- Am I **challenging directly** — saying what I actually think?
 
 If either answer is "no", adjust before proceeding.
 
-### Step 2: Use the SBI Framework (SBI 프레임워크)
+### Step 2: Use the SBI Framework
 
 | Element | Description | Example |
 |---------|-------------|---------|
-| **S**ituation (상황) | When and where | "In yesterday's client meeting..." |
-| **B**ehavior (행동) | What they did (observable) | "...you interrupted the client three times..." |
-| **I**mpact (영향) | The effect | "...which made them visibly frustrated and they cut the meeting short." |
+| **S**ituation  | When and where | "In yesterday's client meeting..." |
+| **B**ehavior  | What they did (observable) | "...you interrupted the client three times..." |
+| **I**mpact  | The effect | "...which made them visibly frustrated and they cut the meeting short." |
 
-### Step 3: Be Humble, Not Arrogant (겸손하게, 오만하지 않게)
+### Step 3: Be Humble, Not Arrogant
 
 - State your perception, not "the truth": "I noticed..." not "You always..."
-- Invite their perspective: "Am I reading this right?" (내가 맞게 보고 있나요?)
+- Invite their perspective: "Am I reading this right?"
 - Be open to being wrong
 
-### Step 4: Give Feedback Immediately (즉시 피드백)
+### Step 4: Give Feedback Immediately
 
 - Don't save it for the 1:1 or review cycle
 - 2-3 minutes after the event, not 2-3 weeks
-- In private for criticism, in public for praise (비판은 사석에서, 칭찬은 공석에서)
+- In private for criticism, in public for praise
 
-### Step 5: Praise More Than Criticize (비판보다 칭찬을 더 많이)
+### Step 5: Praise More Than Criticize
 
 - Ratio: aim for 3-5 praise for every 1 criticism
 - Praise must be **specific** — "great job" is Ruinous Empathy
@@ -115,24 +113,24 @@ If either answer is "no", adjust before proceeding.
 
 ---
 
-## Process: Receiving Feedback (피드백 수용 프로세스)
+## Process: Receiving Feedback
 
-### Step 1: Embrace the Discomfort (불편함을 받아들여라)
+### Step 1: Embrace the Discomfort
 
 - Your first instinct will be to defend. Resist it.
-- Count to 6 before responding. (반응하기 전 6초를 세라)
+- Count to 6 before responding.
 
-### Step 2: Listen to Understand (이해하기 위해 들어라)
+### Step 2: Listen to Understand
 
 - Reward the candor: "Thank you for telling me this."
 - Ask clarifying questions: "Can you give me an example?"
 - Do NOT explain or justify yet.
 
-### Step 3: Manage Your Response (반응을 관리하라)
+### Step 3: Manage Your Response
 
 - If you disagree: "I want to think about this. Can we talk again tomorrow?"
 - If you agree: "You're right, and here's what I'll do differently."
-- Either way: follow up. (어떤 경우든 후속 조치)
+- Either way: follow up.
 
 ---
 
@@ -154,7 +152,7 @@ Full diagnostic: Analyze a workplace situation through all 4 quadrants. Recommen
 **Care Personally Score**: [1-10] — [why]
 **Challenge Directly Score**: [1-10] — [why]
 
-## Recommended Script (SBI)
+## Recommended Script
 - Situation: ...
 - Behavior: ...
 - Impact: ...
@@ -194,35 +192,35 @@ Diagnose a team or relationship pattern across the 4 quadrants.
 
 ---
 
-## Anti-patterns (하지 말아야 할 것들)
+## Anti-patterns
 
-1. **The Feedback Sandwich** (피드백 샌드위치) — Praise-Criticism-Praise dilutes the message and feels manipulative. Just be direct.
+1. **The Feedback Sandwich** — Praise-Criticism-Praise dilutes the message and feels manipulative. Just be direct.
 
-2. **Waiting for the Annual Review** (연말 평가까지 기다리기) — Feedback has a half-life. Deliver within 48 hours or the moment is lost.
+2. **Waiting for the Annual Review** — Feedback has a half-life. Deliver within 48 hours or the moment is lost.
 
-3. **"Just being honest"** ("그냥 솔직한 거야") — This is Obnoxious Aggression disguised as virtue. Honesty without care is cruelty.
+3. **"Just being honest"** — This is Obnoxious Aggression disguised as virtue. Honesty without care is cruelty.
 
-4. **Vague Praise** (모호한 칭찬) — "Good job" teaches nothing. Specify what was good and why it mattered.
+4. **Vague Praise** — "Good job" teaches nothing. Specify what was good and why it mattered.
 
-5. **Criticizing in Public** (공개적 비판) — Always criticize in private. Public criticism triggers shame, not growth.
+5. **Criticizing in Public** — Always criticize in private. Public criticism triggers shame, not growth.
 
-6. **Personalizing the Feedback** (인격에 대한 피드백) — "You're lazy" vs "The report was submitted 3 days late." Attack the behavior, not the person.
+6. **Personalizing the Feedback** — "You're lazy" vs "The report was submitted 3 days late." Attack the behavior, not the person.
 
-7. **The Retrospective Dump** (과거 몰아치기) — Don't store up 6 months of grievances and unload them at once.
+7. **The Retrospective Dump** — Don't store up 6 months of grievances and unload them at once.
 
-8. **Assuming Your Intent Is Obvious** (의도가 당연히 전달된다고 가정) — Always state your care explicitly: "I'm telling you this because I want you to succeed."
+8. **Assuming Your Intent Is Obvious** — Always state your care explicitly: "I'm telling you this because I want you to succeed."
 
 ---
 
 ## Key Principles Summary
 
-| Principle | Korean | One-liner |
-|-----------|--------|-----------|
-| Care Personally | 개인적으로 배려하라 | Show you give a damn about the whole person |
-| Challenge Directly | 직접적으로 도전하라 | Say what you really think, clearly |
-| Humble Feedback | 겸손한 피드백 | You might be wrong — say so |
-| Immediate Feedback | 즉각적 피드백 | 2 minutes, not 2 months |
-| Gauge, Don't Grade | 등급이 아닌 가늠 | It's a compass, not a scorecard |
+| Principle | One-liner |
+|-----------|-----------|
+| Care Personally | Show you give a damn about the whole person |
+| Challenge Directly | Say what you really think, clearly |
+| Humble Feedback | You might be wrong — say so |
+| Immediate Feedback | 2 minutes, not 2 months |
+| Gauge, Don't Grade | It's a compass, not a scorecard |
 
 ---
 

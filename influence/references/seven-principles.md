@@ -8,17 +8,17 @@
 
 | # | Principle | Trigger | Key Phrase | Defense |
 |---|---|---|---|---|
-| 1 | Reciprocity (상호성) | Someone gives you something | "Let me do this for you first" | "Is this a gift or a tactic?" |
-| 2 | Commitment (일관성) | You already said yes to something small | "You said you value X..." | "Would I choose this again today?" |
-| 3 | Social Proof (사회적 증거) | Others are doing it | "9 out of 10 people choose..." | "Are these people really like me?" |
-| 4 | Authority (권위) | Expert/authority figure says so | "Research shows..." | "Is this person truly an expert here?" |
-| 5 | Liking (호감) | You like the person | "We have so much in common!" | "Do I like the deal or the person?" |
-| 6 | Scarcity (희소성) | Limited availability | "Only 3 left / Offer ends today" | "Do I want this, or fear losing it?" |
-| 7 | Unity (일체감) | Shared identity | "We're in this together" | "Am I being grouped for influence?" |
+| 1 | Reciprocity  | Someone gives you something | "Let me do this for you first" | "Is this a gift or a tactic?" |
+| 2 | Commitment  | You already said yes to something small | "You said you value X..." | "Would I choose this again today?" |
+| 3 | Social Proof  | Others are doing it | "9 out of 10 people choose..." | "Are these people really like me?" |
+| 4 | Authority  | Expert/authority figure says so | "Research shows..." | "Is this person truly an expert here?" |
+| 5 | Liking  | You like the person | "We have so much in common!" | "Do I like the deal or the person?" |
+| 6 | Scarcity  | Limited availability | "Only 3 left / Offer ends today" | "Do I want this, or fear losing it?" |
+| 7 | Unity  | Shared identity | "We're in this together" | "Am I being grouped for influence?" |
 
 ---
 
-## Principle 1: Reciprocity (상호성) — Deep Dive
+## Principle 1: Reciprocity — Deep Dive
 
 ### The Rule
 People feel obligated to return favors, gifts, invitations, and concessions.
@@ -58,7 +58,7 @@ The retreat IS the gift. Your concession obligates their concession.
 
 ---
 
-## Principle 2: Commitment & Consistency (일관성) — Deep Dive
+## Principle 2: Commitment & Consistency — Deep Dive
 
 ### The Rule
 People want to be (and appear) consistent with their prior commitments and self-image.
@@ -89,7 +89,7 @@ People want to be (and appear) consistent with their prior commitments and self-
 
 ---
 
-## Principle 3: Social Proof (사회적 증거) — Deep Dive
+## Principle 3: Social Proof — Deep Dive
 
 ### The Rule
 When uncertain, people look to similar others to determine the correct behavior.
@@ -104,11 +104,11 @@ When uncertain, people look to similar others to determine the correct behavior.
 
 | Condition | Effect | Example |
 |---|---|---|
-| Uncertainty (불확실성) | Amplifies dramatically | New employee follows whatever coworkers do |
-| Similarity (유사성) | Strongest influence | "Other CEOs in manufacturing chose..." |
-| Numbers (수량) | Adds credibility | "Join 2 million users" |
-| Proximity (근접성) | More relevant = more powerful | "Your neighbor just installed solar" |
-| Recency (최신성) | Recent proof > old proof | "Last month, 500 companies signed up" |
+| Uncertainty  | Amplifies dramatically | New employee follows whatever coworkers do |
+| Similarity  | Strongest influence | "Other CEOs in manufacturing chose..." |
+| Numbers  | Adds credibility | "Join 2 million users" |
+| Proximity  | More relevant = more powerful | "Your neighbor just installed solar" |
+| Recency  | Recent proof > old proof | "Last month, 500 companies signed up" |
 
 ### Application Tactics
 - Use testimonials from people LIKE your audience (same industry, size, situation)
@@ -124,7 +124,7 @@ When uncertain, people look to similar others to determine the correct behavior.
 
 ---
 
-## Principle 4: Authority (권위) — Deep Dive
+## Principle 4: Authority — Deep Dive
 
 ### The Rule
 People defer to experts and authority figures, often automatically based on symbols rather than substance.
@@ -138,9 +138,9 @@ People defer to experts and authority figures, often automatically based on symb
 
 | Symbol | Example | How It's Exploited |
 |---|---|---|
-| Titles (직함) | Dr., Professor, CEO, General | Fake or irrelevant titles |
-| Clothing (복장) | White coat, suit, uniform | Costume ≠ competence |
-| Trappings (장식) | Expensive car, fancy office, awards | Wealth ≠ expertise |
+| Titles  | Dr., Professor, CEO, General | Fake or irrelevant titles |
+| Clothing  | White coat, suit, uniform | Costume ≠ competence |
+| Trappings  | Expensive car, fancy office, awards | Wealth ≠ expertise |
 
 ### Application Tactics
 - **Establish expertise early** but naturally — have others introduce your credentials
@@ -158,34 +158,34 @@ People defer to experts and authority figures, often automatically based on symb
 
 ---
 
-## Principle 5: Liking (호감) — Deep Dive
+## Principle 5: Liking — Deep Dive
 
 ### The Rule
 We comply more readily with people we like.
 
 ### The Five Liking Factors
 
-**1. Physical Attractiveness (외적 매력)**
+**1. Physical Attractiveness **
 - Halo effect: Attractive people are assumed to be smarter, kinder, more honest
 - Effect on: hiring, salary, court verdicts, elections
 - Not something you can fake, but grooming and presentation matter
 
-**2. Similarity (유사성)**
+**2. Similarity **
 - We like people who are like us in: opinions, personality, background, lifestyle
 - Name-letter effect: We even prefer letters in our own name
 - Salespeople trained to "find common ground" — because it works
 
-**3. Compliments (칭찬)**
+**3. Compliments **
 - Even when we suspect flattery, it still works
 - We like people who like us (reciprocal liking)
 - Sincere > insincere, but even insincere has some effect
 
-**4. Contact & Cooperation (접촉과 협력)**
+**4. Contact & Cooperation **
 - Mere exposure effect: Familiarity breeds liking (not contempt)
 - Cooperative interaction builds bonds faster than competitive
 - Jigsaw classroom: Diverse students forced to cooperate → dramatic reduction in prejudice
 
-**5. Association (연합)**
+**5. Association **
 - Good news bearer = liked; bad news bearer = disliked (kill the messenger)
 - Product + attractive person = product seems more attractive
 - Weather forecasters blamed for bad weather
@@ -200,7 +200,7 @@ We comply more readily with people we like.
 
 ---
 
-## Principle 6: Scarcity (희소성) — Deep Dive
+## Principle 6: Scarcity — Deep Dive
 
 ### The Rule
 Things seem more valuable when they're less available.
@@ -232,7 +232,7 @@ Things seem more valuable when they're less available.
 
 ---
 
-## Principle 7: Unity (일체감) — Deep Dive
+## Principle 7: Unity — Deep Dive
 
 ### The Rule
 People say yes to those they consider "one of us" — shared IDENTITY, not just shared traits.
@@ -251,12 +251,12 @@ People say yes to those they consider "one of us" — shared IDENTITY, not just 
 
 | Type | Mechanism | Example |
 |---|---|---|
-| Kinship (혈연) | Family bonds | "You're like a brother to me" |
-| Locality (지역) | Shared place | "We're both from Ulsan" |
-| Profession (직업) | Shared vocation | "As engineers, we understand..." |
-| Experience (경험) | Shared adversity/joy | "We survived that project together" |
-| Co-creation (공동 창작) | Building together | "Let's design this solution together" |
-| Ritual (의식) | Shared practices | Team traditions, ceremonies |
+| Kinship  | Family bonds | "You're like a brother to me" |
+| Locality  | Shared place | "We're both from Ulsan" |
+| Profession  | Shared vocation | "As engineers, we understand..." |
+| Experience  | Shared adversity/joy | "We survived that project together" |
+| Co-creation  | Building together | "Let's design this solution together" |
+| Ritual  | Shared practices | Team traditions, ceremonies |
 
 ### Application Tactics
 - Invite co-creation: "Help me shape this proposal" → they own it too
@@ -267,7 +267,7 @@ People say yes to those they consider "one of us" — shared IDENTITY, not just 
 
 ---
 
-## Pre-Suasion Techniques (사전 설득)
+## Pre-Suasion Techniques
 
 ### The Opener Matters
 

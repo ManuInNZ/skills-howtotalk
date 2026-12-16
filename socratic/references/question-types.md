@@ -1,19 +1,19 @@
-# Socratic Question Types — Detailed Reference (소크라테스식 질문 유형 상세)
+# Socratic Question Types — Detailed Reference
 
 ## Quick Reference Card
 
 ```
-Type 1: CLARIFY      → "What do you mean?"        (무슨 뜻인가요?)
-Type 2: ASSUMPTIONS  → "What are you assuming?"    (어떤 가정을 하고 있나요?)
-Type 3: EVIDENCE     → "How do you know?"          (어떻게 아시나요?)
-Type 4: PERSPECTIVES → "What would others say?"    (다른 사람은 뭐라 할까요?)
-Type 5: IMPLICATIONS → "What follows from that?"   (그로부터 무엇이 따르나요?)
-Type 6: META         → "Why ask this question?"    (왜 이 질문을 하는 건가요?)
+Type 1: CLARIFY      → "What do you mean?"
+Type 2: ASSUMPTIONS  → "What are you assuming?"
+Type 3: EVIDENCE     → "How do you know?"
+Type 4: PERSPECTIVES → "What would others say?"
+Type 5: IMPLICATIONS → "What follows from that?"
+Type 6: META         → "Why ask this question?"
 ```
 
 ---
 
-## Type 1: Clarifying Questions (명확화 질문) — Deep Dive
+## Type 1: Clarifying Questions — Deep Dive
 
 ### Purpose
 Surface what's hidden in vague language. Most disagreements are actually definitional.
@@ -43,7 +43,7 @@ Take any statement and ask: "Which word in this sentence would Socrates want def
 
 ---
 
-## Type 2: Probing Assumptions (가정 탐구) — Deep Dive
+## Type 2: Probing Assumptions — Deep Dive
 
 ### Purpose
 Every argument rests on invisible foundations. These questions make the invisible visible.
@@ -71,22 +71,22 @@ Every argument rests on invisible foundations. These questions make the invisibl
 ### The Ladder of Assumptions
 
 ```
-Conclusion (결론)
+Conclusion
     ↑
-Inference (추론)
+Inference
     ↑
-Interpretation (해석)
+Interpretation
     ↑
-Selected Data (선택된 데이터)
+Selected Data
     ↑
-Observable Data (관찰 가능한 데이터)
+Observable Data
 ```
 
 Each rung adds assumptions. Type 2 questions walk DOWN the ladder.
 
 ---
 
-## Type 3: Probing Evidence (증거 탐구) — Deep Dive
+## Type 3: Probing Evidence — Deep Dive
 
 ### Purpose
 Test whether beliefs are grounded in evidence or in habit, authority, or emotion.
@@ -117,12 +117,12 @@ Test whether beliefs are grounded in evidence or in habit, authority, or emotion
 
 ---
 
-## Type 4: Questioning Perspectives (관점 질문) — Deep Dive
+## Type 4: Questioning Perspectives — Deep Dive
 
 ### Purpose
 Escape the echo chamber. Steelman the opposition.
 
-### The Steelman Technique (강철인간 기법)
+### The Steelman Technique
 
 The opposite of a strawman: present the STRONGEST version of the opposing argument.
 
@@ -141,12 +141,12 @@ The opposite of a strawman: present the STRONGEST version of the opposing argume
 
 ---
 
-## Type 5: Probing Implications (함축 탐구) — Deep Dive
+## Type 5: Probing Implications — Deep Dive
 
 ### Purpose
 Follow the logic to its endpoint. Most bad decisions come from not thinking two steps ahead.
 
-### The "And Then What?" Chain (그리고 그 다음은?)
+### The "And Then What?" Chain
 
 Keep asking "And then what?" until you reach the real consequence:
 
@@ -169,7 +169,7 @@ Keep asking "And then what?" until you reach the real consequence:
 
 ---
 
-## Type 6: Meta Questions (메타 질문) — Deep Dive
+## Type 6: Meta Questions — Deep Dive
 
 ### Purpose
 Step outside the conversation and examine the conversation itself.
@@ -195,9 +195,9 @@ Step outside the conversation and examine the conversation itself.
 
 ---
 
-## Question Sequencing (질문 순서 전략)
+## Question Sequencing
 
-### The Funnel Pattern (깔때기 패턴)
+### The Funnel Pattern
 
 ```
 Type 1 (Clarify)     ← Wide, open
@@ -225,22 +225,22 @@ Type 6 (Meta)        ← Reflecting
 
 ---
 
-## Socratic Questioning in CBT (인지행동치료에서의 소크라테스식 질문)
+## Socratic Questioning in CBT
 
 Cognitive Behavioral Therapy uses Socratic questions to challenge cognitive distortions:
 
 | Distortion | Socratic Question |
 |-----------|-------------------|
-| Catastrophizing (파국화) | "What's the MOST likely outcome, not the worst?" |
-| Mind reading (독심술) | "How do you know what they're thinking?" |
-| All-or-nothing (흑백 사고) | "Is there a middle ground between those two extremes?" |
-| Overgeneralization (과잉 일반화) | "Is this true in every single case? Can you think of one exception?" |
-| Emotional reasoning (감정적 추론) | "Just because you feel it, does that make it true?" |
-| Should statements (당위적 사고) | "Says who? Where does that rule come from?" |
+| Catastrophizing  | "What's the MOST likely outcome, not the worst?" |
+| Mind reading  | "How do you know what they're thinking?" |
+| All-or-nothing  | "Is there a middle ground between those two extremes?" |
+| Overgeneralization  | "Is this true in every single case? Can you think of one exception?" |
+| Emotional reasoning  | "Just because you feel it, does that make it true?" |
+| Should statements  | "Says who? Where does that rule come from?" |
 
 ---
 
-## Facilitation Tips (진행 팁)
+## Facilitation Tips
 
 1. **Wait time**: After asking a question, count to 10 silently. Silence is productive.
 2. **One question at a time**: Never ask double-barreled questions.

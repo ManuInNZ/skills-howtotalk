@@ -6,7 +6,7 @@
 
 ## The Five Steps
 
-### S — Share Your Facts (사실을 공유하라)
+### S — Share Your Facts
 
 Facts are the **least controversial** and **most persuasive** elements of your story.
 
@@ -31,13 +31,13 @@ Facts are the **least controversial** and **most persuasive** elements of your s
 
 ---
 
-### T — Tell Your Story (당신의 해석을 말하라)
+### T — Tell Your Story
 
 After laying the factual foundation, share your **interpretation** — but own it as YOUR story, not THE truth.
 
 **Key principle:** Your story is a HYPOTHESIS, not a verdict.
 
-**Tentative language (잠정적 언어):**
+**Tentative language:**
 - "I'm beginning to wonder if..."
 - "The story I'm telling myself is..."
 - "From where I sit, it looks like..."
@@ -55,7 +55,7 @@ After laying the factual foundation, share your **interpretation** — but own i
 
 ---
 
-### A — Ask for Others' Paths (상대방의 관점을 물어라)
+### A — Ask for Others' Paths
 
 Genuinely invite the other person to share their facts AND stories.
 
@@ -79,7 +79,7 @@ Genuinely invite the other person to share their facts AND stories.
 
 ---
 
-### T — Talk Tentatively (잠정적으로 말하라)
+### T — Talk Tentatively
 
 This is not about being wishy-washy. It's about acknowledging that your story is YOUR interpretation, not absolute truth.
 
@@ -98,7 +98,7 @@ This is not about being wishy-washy. It's about acknowledging that your story is
 
 ---
 
-### E — Encourage Testing (검증을 권장하라)
+### E — Encourage Testing
 
 Actively make it safe for the other person to disagree with your story.
 

@@ -16,7 +16,7 @@ tools:
 
 ## Overview
 
-A Crucial Conversation (결정적 대화) occurs when three conditions collide: (1) stakes are high (이해관계가 크다), (2) opinions differ (의견이 다르다), (3) emotions are strong (감정이 격하다). Most people handle these moments with either silence (침묵) or violence (공격) — both destroy dialogue. This framework teaches how to stay in dialogue when it matters most.
+A Crucial Conversation occurs when three conditions collide: (1) stakes are high, (2) opinions differ, and (3) emotions are strong. Most people handle these moments with either silence or violence — both destroy dialogue. This framework teaches how to stay in dialogue when it matters most.
 
 ## Sub-commands
 
@@ -29,7 +29,7 @@ A Crucial Conversation (결정적 대화) occurs when three conditions collide: 
 
 ---
 
-## Core Concept: The Pool of Shared Meaning (공유 의미의 풀)
+## Core Concept: The Pool of Shared Meaning
 
 Every conversation has a "pool" of shared meaning — all the information, ideas, theories, feelings, and opinions that participants share openly. The larger the pool:
 - Better decisions (more information available)
@@ -39,12 +39,12 @@ Every conversation has a "pool" of shared meaning — all the information, ideas
 **Goal of every crucial conversation:** Keep filling the pool, even when it's hard.
 
 **Two main threats to the pool:**
-1. **Silence** (침묵) — Withholding information from the pool
+1. **Silence** — Withholding information from the pool
    - Masking: Understating or selectively showing true opinions
    - Avoiding: Steering away from sensitive subjects entirely
    - Withdrawing: Pulling out of the conversation altogether
 
-2. **Violence** (폭력적 대화) — Forcing meaning into the pool
+2. **Violence** — Forcing meaning into the pool
    - Controlling: Coercing others to your way of thinking (cutting off, overstating, speaking absolutes)
    - Labeling: Putting a label on people or ideas to dismiss them
    - Attacking: Moving from winning the argument to making the other person suffer
@@ -53,7 +53,7 @@ Every conversation has a "pool" of shared meaning — all the information, ideas
 
 ## Process
 
-### Step 1: Start with Heart (마음에서 시작하라)
+### Step 1: Start with Heart
 
 Before opening your mouth, get clear on what you REALLY want:
 
@@ -62,9 +62,9 @@ Before opening your mouth, get clear on what you REALLY want:
 3. **What do I really want for the relationship?**
 4. **How would I behave if I really wanted these results?**
 
-**The Sucker's Choice (바보의 선택):** The false dilemma that you must choose between honesty and kindness. Refuse it. Ask: "How can I be 100% honest AND 100% respectful?"
+**The Sucker's Choice:** The false dilemma that you must choose between honesty and kindness. Refuse it. Ask: "How can I be 100% honest AND 100% respectful?"
 
-### Step 2: Learn to Look (관찰하는 법을 배워라)
+### Step 2: Learn to Look
 
 Watch for two critical signals during the conversation:
 
@@ -80,47 +80,46 @@ Watch for two critical signals during the conversation:
 
 **Dual-processing:** Simultaneously watch the CONTENT and the CONDITIONS (safety level).
 
-### Step 3: Make It Safe (안전하게 만들어라)
+### Step 3: Make It Safe
 
 When safety breaks down, step OUT of the content and restore safety:
 
 **Two conditions for safety:**
-1. **Mutual Purpose (상호 목적)** — Do they believe I care about their goals?
+1. **Mutual Purpose ** — Do they believe I care about their goals?
    - If missing → use CRIB:
      - **C**ommit to seek mutual purpose: "I want to find something that works for both of us"
      - **R**ecognize the purpose behind the strategy: What do they REALLY want?
      - **I**nvent a mutual purpose: Find a higher/broader goal you share
      - **B**rainstorm new strategies: With mutual purpose clear, generate options together
 
-2. **Mutual Respect (상호 존중)** — Do they believe I respect them?
+2. **Mutual Respect ** — Do they believe I respect them?
    - If missing → Apologize sincerely if you've been disrespectful
    - Find something genuinely respectable about the person
    - Contrast to fix misunderstandings
 
-**Contrasting (대비 기법):**
+**Contrasting:**
 - "I DON'T want you to think [the negative thing they fear]. I DO want [your actual positive purpose]."
 - Example: "I don't want you to think I'm questioning your competence. I do want to find a way we can meet the deadline together."
 
-### Step 4: Master My Stories (나의 이야기를 통제하라)
+### Step 4: Master My Stories
 
 Between what happens and how we feel, there's a story we tell ourselves:
 
 ```
 See/Hear → Tell a Story → Feel → Act
-(관찰)     (이야기)       (감정)  (행동)
 ```
 
-**Three "Clever Stories" (교묘한 이야기) that keep us stuck:**
-1. **Victim Story (피해자 이야기):** "It's not my fault" — I am innocent, blameless
-2. **Villain Story (악당 이야기):** "It's all your fault" — The other person is evil/stupid/wrong
-3. **Helpless Story (무력감 이야기):** "There's nothing I can do" — I have no options
+**Three "Clever Stories" that keep us stuck:**
+1. **Victim Story:** "It's not my fault" — I am innocent, blameless
+2. **Villain Story:** "It's all your fault" — The other person is evil/stupid/wrong
+3. **Helpless Story:** "There's nothing I can do" — I have no options
 
 **Counter-technique — Turn victims into actors, villains into humans, helpless into able:**
 - "What am I pretending not to notice about MY role in this?"
 - "Why would a reasonable, rational, decent person do what they did?"
 - "What do I really want? What would I do right now to move toward that?"
 
-### Step 5: STATE My Path (STATE 기법으로 말하라)
+### Step 5: STATE My Path
 
 The core method for sharing tough messages:
 
@@ -134,7 +133,7 @@ The core method for sharing tough messages:
 
 **Key:** Start with FACTS, not stories. Facts are the least controversial starting point and hardest to disagree with.
 
-### Step 6: Explore Others' Paths (상대방의 길을 탐색하라)
+### Step 6: Explore Others' Paths
 
 When the OTHER person has a story (especially angry/silent):
 
@@ -149,15 +148,15 @@ When the OTHER person has a story (especially angry/silent):
 - **B**uild: Add elements they might have missed
 - **C**ompare: When you genuinely disagree, compare your views (don't say "wrong")
 
-### Step 7: Move to Action (행동으로 옮겨라)
+### Step 7: Move to Action
 
 Dialogue without decision is just talk. Before ending:
 
 1. **Decide HOW to decide:**
-   - **Command** (명령): One person decides (appropriate when it's their authority)
-   - **Consult** (자문): Gather input, then one person decides
-   - **Vote** (투표): Majority rules (when efficiency > quality)
-   - **Consensus** (합의): Everyone agrees (highest quality, slowest)
+   - **Command**: One person decides (appropriate when it's their authority)
+   - **Consult**: Gather input, then one person decides
+   - **Vote**: Majority rules (when efficiency > quality)
+   - **Consensus**: Everyone agrees (highest quality, slowest)
 
 2. **Document the decision:**
    - **Who** does **What** by **When**
